@@ -16,8 +16,8 @@ Generates a halftone filter effect.
 
 | Parameter | Options |
 | --- | --- |
-| `dot_shape` | `elipse, rectangle` |
-| `resolution` | `normal, hi-res (2x output size)` |
+| `dot_shape` | `elipse`<br/>`rectangle` |
+| `resolution` | `normal`<br/>`hi-res (2x output size)` |
 
 Both resolution and antialias_scale affect the output image dimensions.
 
