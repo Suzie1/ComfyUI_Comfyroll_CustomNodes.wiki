@@ -1,5 +1,4 @@
-💊 LoRA
-
-CR Load LoRA
-CR LoRA Stack
-CR Apply LoRA Stack
+__💊 LoRA__
+* CR Load LoRA
+* CR LoRA Stack
+* CR Apply LoRA Stack
