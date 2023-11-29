@@ -14,3 +14,7 @@
 * H11 to H999999999 for horizontal rows
 * V11 to V999999999 for vertical columns
 * Zero is not permitted e.g. H30
+
+![comic panels](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/bf62aacb-e6f5-462d-8c0f-b71d5549f31e)
+
+![comic panels 2](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/73fb4884-0915-43e3-9644-86d80ec5a22e)
