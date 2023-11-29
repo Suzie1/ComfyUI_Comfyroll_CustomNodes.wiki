@@ -31,11 +31,3 @@
 * CR Image Border
 * CR Color Panel
 * CR Simple Text Panel
-
-
-**CR Comic Panel Templates**
-* custom_panel_layout permitted values
-* G11 to G99 for grids
-* H11 to H999999999 for horizontal rows
-* V11 to V999999999 for vertical columns
-* Zero is not permitted e.g. H30
