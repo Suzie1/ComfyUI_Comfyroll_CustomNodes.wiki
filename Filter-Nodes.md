@@ -1,11 +1,17 @@
 
 ### CR Color Tint
 
-Based on Color Tint node by hnmr293.
+Based on Color Tint node by hnmr293. Applies a color tint to the image.
+
+Supports custom colors ✅ Supports batch processing ✅
+
+![CR Color Tint 1](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/26815970-a194-4965-9958-60205fae5f87)
+
+![CR Color Tint](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/0c279396-8595-4303-9c38-1eefb538c4d5)
 
 | Settings | Original Image | Filtered Image |
 | --- | --- | --- |
-|  |  |  |
+| `yellow` | ![SDXL10__00007_](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/7605f151-5417-47f7-8fe9-382b03e1dd0e) | ![ComfyUI_00062_](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/84375bef-6e9f-4691-9b79-3be515d08dc8) |
 
 ***
 
