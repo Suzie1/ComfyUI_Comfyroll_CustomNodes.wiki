@@ -8,6 +8,11 @@
 ***
 ### CR Color Bars
 
+| Parameter | Options |
+| --- | --- |
+| `dot_shape` | `elipse`<br/>`rectangle` |
+| `resolution` | `normal`<br/>`hi-res (2x output size)` |
+
 Supports custom colors ✅
 
 ![CR_Color_Bars](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/154fd844-0d97-4841-b273-fcb596a7bc65)
@@ -15,10 +20,18 @@ Supports custom colors ✅
 ***
 ### CR Style Bars
 
+| Parameter | Options |
+| --- | --- |
+| `mode` | `color bars`<br/>`sin wave`<br/>`gradient bars` |
+
 ![CR_Style_Bars2](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/7b6968dc-2011-4d12-92c4-5836545e25d1)
 
 ***
 ### CR Checker Pattern
+
+| Parameter | Options |
+| --- | --- |
+| `mode` | `regular`<br/>`stepped` |
 
 Supports custom colors ✅
 
@@ -27,10 +40,18 @@ Supports custom colors ✅
 ***
 ### CR Polygons
 
+| Parameter | Options |
+| --- | --- |
+| `mode` | `hexagons`<br/>`triangles` |
+
 Supports custom colors ✅
 
 ***
 ### CR Color Gradient
+
+| Parameter | Options |
+| --- | --- |
+| `orientation` | `vertical`<br/>`horizontal` |
 
 ![CR_Color_Gradient](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/27a6f46e-c177-40ff-8210-af04f296b63b)
 
