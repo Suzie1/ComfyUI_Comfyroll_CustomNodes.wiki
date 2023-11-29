@@ -10,8 +10,7 @@
 
 | Parameter | Options |
 | --- | --- |
-| `dot_shape` | `elipse`<br/>`rectangle` |
-| `resolution` | `normal`<br/>`hi-res (2x output size)` |
+| `orientation` | `vertical`<br/>`horizontal`<br/>`diagonal`<br/>`alt_diagonal` |
 
 Supports custom colors ✅
 
