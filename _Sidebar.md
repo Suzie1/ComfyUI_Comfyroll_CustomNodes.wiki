@@ -11,9 +11,7 @@
 * [Upscale Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Upscale-Nodes)
 * [SDXL Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/SDXL-Nodes)
 * [ControlNet Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/ControlNet-Nodes)
-
 * [LoRA Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/LoRA-Nodes)
-
+* [Aspect Ratio Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Aspect-Ratio-Nodes)
 * [Pipe Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Pipe-Nodes)
-
 * [Utility Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Utility-Nodes)
