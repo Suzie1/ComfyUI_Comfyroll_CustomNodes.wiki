@@ -1,5 +1,12 @@
 
 ### CR Color Tint
+
+Based on Color Tint node by hnmr293.
+
+| Settings | Original Image | Filtered Image |
+| --- | --- | --- |
+|  |  |  |
+
 ***
 
 ### CR Halftone Filter
