@@ -7,8 +7,7 @@
 ![batch](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/773ab398-23f6-4f72-8f63-143b4a01b627)
 
 ***
-### Comic Panel Templates
-***
+### CR Comic Panel Templates
 
 * custom_panel_layout permitted values
 * G11 to G99 for grids
