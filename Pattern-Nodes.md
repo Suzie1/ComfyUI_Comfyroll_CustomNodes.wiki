@@ -16,7 +16,13 @@
 
 Supports custom colors ✅
 
-![CR_Color_Bars](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/154fd844-0d97-4841-b273-fcb596a7bc65)
+<img src="https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/0fa89138-fd21-46af-b7d6-591a81394ac5" width="1024"> 
+
+**Examples**
+| Settings | Output | Settings | Output |
+| --- | --- | --- | --- |
+| `bar_frequency = 5`<br/>`orientation = vertical` | <img src="https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/ece0f5ba-355d-4689-9276-7d9e26aa5e5f" width="192">  | `bar_frequency = 2`<br/>`orientation = alt_diagonal` | <img src="https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/5b735c81-cf3c-47af-b574-c3eb45f00c52" width="192"> |
+| `bar_frequency = 1`<br/>`orientation = vertical`<br/>`offset = 0.8` | <img src="https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/abb2cd07-a962-4db3-aa88-3c97cccb0d07" width="192"> |
 
 ***
 ### CR Style Bars
