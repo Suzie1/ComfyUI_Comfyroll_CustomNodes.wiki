@@ -4,10 +4,15 @@
 
 ### CR Halftone Filter
 
+Node coded by Kinglord.
+Generates a halftone filter effect.
+
 | Parameter | Options |
 | --- | --- |
 | `dot_shape` | `elipse, rectangle` |
 | `resolution` | `normal, hi-res (2x output size)` |
+
+Both resolution and antialias_scale affect the output image dimensions.
 
 ![CR Halftone Filter](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/2cf9e83a-20a3-4480-9feb-e656fec9f213)
 
