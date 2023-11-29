@@ -19,7 +19,7 @@
 | --- | --- |
 | CR Simple Meme Template | Comic Panel Templates | 
 
-👓 [Filter Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Filter-Nodes)
+🎨 [Filter Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Filter-Nodes)
 
 | | |
 | --- | --- |
