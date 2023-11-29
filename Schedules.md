@@ -1,4 +1,4 @@
-📋 Schedules
+__📋 Schedules__
 * CR Simple Schedule
 * CR Central Schedule
 * CR Combine Schedules
