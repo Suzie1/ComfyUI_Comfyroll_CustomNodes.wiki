@@ -4,6 +4,11 @@
 
 ### CR Halftone Filter
 
+| Parameter | Options |
+| --- | --- |
+| `dot_shape` | `elipse, rectangle` |
+| `resolution` | `normal, hi-res (2x output size)` |
+
 ![CR Halftone Filter](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/2cf9e83a-20a3-4480-9feb-e656fec9f213)
 
 | Settings | Original Image | Filtered Image |
