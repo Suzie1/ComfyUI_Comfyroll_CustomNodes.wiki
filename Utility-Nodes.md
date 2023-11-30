@@ -18,7 +18,7 @@
 
 | | |
 | --- | --- |
-| CR Image Border | CR Color Panel | CR Simple Text Panel | CR Index Reset | CR Trigger |
+| CR Index | CR Index Increment | CR Index Multiply | CR Index Reset | CR Trigger |
 
 # Index
 ***
