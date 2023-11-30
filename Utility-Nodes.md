@@ -3,9 +3,10 @@
 
 | | | |
 | --- | --- | --- |
-| CR Halftone Grid | CR Color Bars | CR Style Bars |
-| CR Checker Pattern | CR Polygons | CR Color Gradient |
-| CR Radial Gradiant | CR Starburst Lines | CR Starburst Colors |
+| CR Image Input Switch | CR Image Input Switch (4 way) | CR Conditioning Input Switch |
+| CR Clip Input Switch | CR Model Input Switch | CR ControlNet Input Switch |
+| CR VAE Input Switch | CR Text Input Switch | CR Text Input Switch (4 way) |
+| CR Switch Model and CLIP | | |
 
 🔤 [Conversion Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Conversion)
 
@@ -16,8 +17,8 @@
 
 👽 [Index Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Template-Nodes)
 
-| | |
-| --- | --- |
+| | | | | |
+| --- | --- | --- | --- | --- |
 | CR Index | CR Index Increment | CR Index Multiply | CR Index Reset | CR Trigger |
 
 # Index
