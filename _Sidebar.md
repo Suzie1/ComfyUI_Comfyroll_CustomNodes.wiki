@@ -17,6 +17,7 @@
 * [Pipe Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Pipe-Nodes)
 * [Utility Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Utility-Nodes)
 > * [Logic Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Logic-Nodes)
+> * [Process Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Process-Nodes)
 > * [Conversion Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Conversion-Nodes)
 > * [Index Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Index-Nodes)
 * [Other Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Other-Nodes)
