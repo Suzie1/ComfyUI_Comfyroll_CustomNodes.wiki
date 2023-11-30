@@ -23,5 +23,5 @@
 **Examples**
 | Settings | Output | Settings | Output |
 | --- | --- | --- | --- |
-| `font-outline_thickness = 50`<br/>`font_outline_color = red` | <img src="https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/2cf3e44f-b9e3-4980-ac9c-fd65902238b9" width="192">  | `font-outline_thickness = 5`<br/>`font_outline_color = white` | <img src="https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/d74e7d24-a199-4b67-9353-61275d243b48" width="192"> |
+| `font_outline_thickness = 50`<br/>`font_outline_color = red` | <img src="https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/2cf3e44f-b9e3-4980-ac9c-fd65902238b9" width="192">  | `font_outline_thickness = 5`<br/>`font_outline_color = white` | <img src="https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/d74e7d24-a199-4b67-9353-61275d243b48" width="192"> |
 
