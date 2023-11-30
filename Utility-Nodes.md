@@ -8,7 +8,7 @@
 | CR VAE Input Switch | CR Text Input Switch | CR Text Input Switch (4 way) |
 | CR Switch Model and CLIP | | |
 
-🔂 [Process Nodes]()
+🔂 [Process Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Process-Nodes)
 
 | | | |
 | --- | --- | --- |
