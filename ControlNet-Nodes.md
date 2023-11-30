@@ -6,3 +6,5 @@
 ### CR Multi-ControlNet Stack
 ***
 ### CR Apply Multi-ControlNet Stack
+
+The method used in CR Apply Multi-ControlNet is to chain the conditioning so that the output from the first Controlnet becomes the input to the second.
