@@ -1,5 +1,5 @@
 
-🌈 [Logic Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Logic-Switches)
+🌈 [Logic Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Logic-Nodes)
 
 | | | |
 | --- | --- | --- |
@@ -15,20 +15,8 @@
 | CR String To Number | CR String To Combo | CR Float To String | CR Float To Integer |
 | CR Integer To String | CR Text List To String  | CR Seed to Int | |
 
-👽 [Index Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Template-Nodes)
+👽 [Index Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Index-Nodes)
 
 | | | | | |
 | --- | --- | --- | --- | --- |
 | CR Index | CR Index Increment | CR Index Multiply | CR Index Reset | CR Trigger |
-
-# Index
-***
-### CR Index
-***
-### CR Index Increment
-***
-### CR Index Multiply
-***
-### CR Index Reset
-***
-### CR Trigger
