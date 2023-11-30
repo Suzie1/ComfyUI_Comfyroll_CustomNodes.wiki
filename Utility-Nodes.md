@@ -30,6 +30,9 @@
 # Logic
 ***
 ### CR Image Input Switch
+
+![CR Image Input Switch](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/35bea82d-4ff6-4ee1-9254-8c3f9a64a4eb)
+
 ***
 ### CR Image Input Switch (4 way)
 ***
