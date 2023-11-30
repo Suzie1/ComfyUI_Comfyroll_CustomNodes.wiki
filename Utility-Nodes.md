@@ -34,6 +34,9 @@
 ### CR Image Input Switch (4 way)
 ***
 ### CR Latent Input Switch
+
+![CR Latent Input Switch](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/eb3dd2d6-366c-4220-b8bf-a6c5e7142fa7)
+
 ***
 ### CR Conditioning Input Switch
 ***
