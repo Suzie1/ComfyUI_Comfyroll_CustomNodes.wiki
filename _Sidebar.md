@@ -17,4 +17,5 @@
 * [Pipe Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Pipe-Nodes)
 * [Utility Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Utility-Nodes)
 > * [Logic Switches](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Logic-Switches)
+> * [Conversion](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Conversion)
 * [Other Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Other-Nodes)
