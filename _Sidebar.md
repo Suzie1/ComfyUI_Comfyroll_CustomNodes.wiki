@@ -16,4 +16,5 @@
 * [Aspect Ratio Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Aspect-Ratio-Nodes)
 * [Pipe Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Pipe-Nodes)
 * [Utility Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Utility-Nodes)
+> * [Logic Switches](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Logic-Switches)
 * [Other Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Other-Nodes)
