@@ -62,6 +62,10 @@ Supports custom colors ✅
 
 ![CR_Color_Gradient](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/27a6f46e-c177-40ff-8210-af04f296b63b)
 
+Example random color gradient.
+
+![CR Random Hex Color](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/7d6dd66e-7a80-484c-a69d-3691fd2babc8)
+
 ***
 ### CR Radial Gradiant
 
