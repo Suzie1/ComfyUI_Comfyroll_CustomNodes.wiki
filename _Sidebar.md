@@ -10,6 +10,7 @@
 > * [Schedules](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Schedules)
 * [Model Merge Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Model-Merge-Nodes)
 * [Upscale Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Upscale-Nodes)
+* [XY Grid Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/XY-Grid-Nodes)
 * [SDXL Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/SDXL-Nodes)
 * [ControlNet Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/ControlNet-Nodes)
 * [LoRA Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/LoRA-Nodes)
