@@ -22,3 +22,4 @@
 > * [Conversion Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Conversion-Nodes)
 > * [Index Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Index-Nodes)
 * [Other Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Other-Nodes)
+* [Legacy Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Legacy-Nodes)
