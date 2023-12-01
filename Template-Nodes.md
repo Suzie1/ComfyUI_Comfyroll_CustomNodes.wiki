@@ -1,5 +1,13 @@
 ### CR Simple Meme Template
 
+* The two text entry boxes are for the top and bottom text.
+* Text can be added either on a color bar or as an overlay.
+* Both top and bottom text are optional.
+* Only the first two lines will be used for top and bottom text.
+* If you enter more than two lines then any additional lines will be ignored.
+* If you enter both top and bottom text and select a single bar (top or bottom), then one of texts will be ouput as overlay text.
+* If you enter both top and bottom text and select no bars, then both texts will be output as overlay text.
+
 ![image](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/bf20ef96-ea9d-4853-9874-55f8a861315e)
 
 ![CR Simple Meme Template](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/41daafbe-4c06-48b8-8b05-a9955e8a8ee0)
