@@ -8,3 +8,5 @@
 ### CR Apply Multi-ControlNet Stack
 
 The method used in CR Apply Multi-ControlNet is to chain the conditioning so that the output from the first Controlnet becomes the input to the second.
+
+![Efficiency_Compability](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/c585bd3f-317b-4cec-b821-6da377348b5a)
