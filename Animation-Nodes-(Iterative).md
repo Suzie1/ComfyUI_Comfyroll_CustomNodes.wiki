@@ -27,7 +27,7 @@ CR Output Schedule To File | CR Load Schedule From File | CR Schedule Input Swit
 | --- | --- | --- |
 | CR Load Animation Frames | CR Load Flow Frames | CR Output Flow Frames |
 
-## Utlity Nodes
+[Animation Utility Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Animation-Utility-Nodes)
 
 | | |
 | --- | --- |
