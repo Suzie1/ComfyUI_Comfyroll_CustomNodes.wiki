@@ -32,10 +32,12 @@ CR Output Schedule To File | CR Load Schedule From File | CR Schedule Input Swit
 
 [Prompt Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Prompt-Nodes)
 
-| | | | |
-| --- | --- | --- | --- |
-| CR Prompt List | CR Prompt List Keyframes | CR Simple Prompt List | CR Simple Prompt List Keyframes |
-| CR Keyframe List | CR Encode Scheduled Prompts | CR Load Prompt Style | 
+| | |
+| --- | --- |
+| CR Prompt List | CR Prompt List Keyframes |
+| CR Simple Prompt List | CR Simple Prompt List Keyframes |
+| CR Keyframe List | CR Encode Scheduled Prompts |
+| CR Load Prompt Style | | 
 
 [Interpolation Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Interpolation-Nodes)
 
