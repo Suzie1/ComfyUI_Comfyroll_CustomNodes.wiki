@@ -7,6 +7,9 @@
 
 ***
 ### CR SD1.5 Aspect Ratio
+
+![custom_nodes_image7b](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/6fa39ab8-a057-48ee-9b2b-8f22dd80a332)
+
 ***
 ### CR Aspect Ratio
 
