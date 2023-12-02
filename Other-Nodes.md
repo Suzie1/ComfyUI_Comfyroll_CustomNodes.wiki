@@ -13,6 +13,11 @@
 ### CR Value
 ***
 ### CR Conditioning Mixer
+
+Allows easy switching between three different conditioning mixing methods.
+
+![image](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/04f30146-9b68-4406-b311-2e651c2cee55)
+
 ***
 ### CR Select Model
 
