@@ -32,3 +32,8 @@
 | CR Image Panel | CR Page Layout | CR Image Grid Panel |
 | CR Image Border | CR Color Panel | CR Simple Text Panel |
 
+🔧 [Graphics Utility Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Graphics-Utility-Nodes)
+
+| | |
+| --- | --- |
+| CR Random Color | CR Random RGB | 
