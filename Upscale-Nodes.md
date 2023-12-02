@@ -14,3 +14,6 @@
 ***
 ### CR Apply Multi Upscale
 
+![upscale2](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/a1236def-060e-4d0c-bfe8-e4f5c667838f)
+
+
