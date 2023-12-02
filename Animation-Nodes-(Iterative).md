@@ -30,6 +30,21 @@ CR Output Schedule To File | CR Load Schedule From File | CR Schedule Input Swit
 | CR Text List | CR Text List Simple | 
 | CR Image List | CR Image List Simple | 
 
+[Prompt Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Prompt-Nodes)
+
+| | | | |
+| --- | --- | --- | --- |
+| CR Prompt List | CR Prompt List Keyframes | CR Simple Prompt List | CR Simple Prompt List Keyframes |
+| CR Keyframe List | CR Encode Scheduled Prompts | CR Load Prompt Style | 
+
+[Interpolation Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Interpolation-Nodes)
+
+| | |
+| --- | --- |
+| CR Gradient Float | CR Gradient Integer | 
+| CR Increment Float | CR Increment Integer | 
+| CR Interpolate Latents | | 
+
 [IO Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/IO-Nodes)
 
 | | | |
