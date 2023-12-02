@@ -11,15 +11,6 @@ CR Image List
 
 CR Image List Simple
 
-## Gradient and Increment Nodes
-CR Gradient Float
-
-CR Gradient Integer
-
-CR Increment Float
-
-CR Increment Integer
-
 ## Cycler Nodes
 CR Cycle Models
 
