@@ -7,3 +7,5 @@
 ### CR Simple Prompt List Keyframes
 ***
 ### CR Keyframe List
+***
+### CR Encode Scheduled Prompts
