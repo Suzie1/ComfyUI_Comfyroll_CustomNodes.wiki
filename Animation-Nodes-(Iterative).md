@@ -24,13 +24,6 @@ CR Cycle Images
 
 CR Cycle Images Simple
 
-## Index Nodes
-CR Index Reset
-
-CR Index increment
-
-CR Index Multiply
-
 ## Latent Nodes
 CR Interpolate Latents
 
