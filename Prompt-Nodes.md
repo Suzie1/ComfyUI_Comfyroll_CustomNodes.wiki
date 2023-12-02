@@ -10,4 +10,4 @@
 ***
 ### CR Encode Scheduled Prompts
 ***
-### CR Encode Scheduled Prompts
+### CR Load Prompt Style
