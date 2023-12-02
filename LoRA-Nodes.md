@@ -6,3 +6,5 @@
 ### CR LoRA Stack
 ***
 ### CR Apply LoRA Stack
+
+![Efficiency_Compability](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/3091bd92-74b3-455c-b85e-a0f284d685b3)
