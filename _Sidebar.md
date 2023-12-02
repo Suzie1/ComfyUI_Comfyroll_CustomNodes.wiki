@@ -21,5 +21,6 @@
 > * [Process Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Process-Nodes)
 > * [Conversion Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Conversion-Nodes)
 > * [Index Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Index-Nodes)
+> * [Graphic Utility Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Graphic-Utility-Nodes)
 * [Other Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Other-Nodes)
 * [Legacy Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Legacy-Nodes)
