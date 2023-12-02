@@ -1,5 +1,3 @@
-### CR Multi Upscale Stack
-***
 ### CR Upscale Image
 
 * `image`: Input image to be upscaled.
@@ -11,6 +9,10 @@
 * `supersample`: Boolean indicating whether to supersample the image.
 * `rounding_modulus`: Modulus used for rounding during the upscale process.
 
+![upscale1](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/8bb68903-2071-4a38-9314-f5d1cf33946f)
+
+***
+### CR Multi Upscale Stack
 ***
 ### CR Apply Multi Upscale
 
