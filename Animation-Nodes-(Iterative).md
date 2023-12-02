@@ -1,36 +1,3 @@
-## Scheduling Nodes
-
-CR Schedule Prompts SD1.5
-
-CR Schedule Prompts SDXL
-
-CR Simple Value Scheduler
-
-CR Simple Text Scheduler
-
-CR Simple Scheduler
-
-CR Central Scheduling Table
-
-CR Value Scheduler
-
-CR Text Scheduler
-
-CR Load Scheduled Models
-
-## Prompt Keyframe Nodes
-CR Simple Prompt List
-
-CR Simple Prompt List Keyframes
-
-CR Prompt List
-
-CR Prompt List Keyframes
-
-CR Keyframe List
-
-CR Promp Text
-
 ## List Nodes
 CR Model List
 
