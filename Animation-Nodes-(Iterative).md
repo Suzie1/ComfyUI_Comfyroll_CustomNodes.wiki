@@ -28,19 +28,7 @@ CR Cycle Images Simple
 CR Interpolate Latents
 
 ## IO Nodes
-CR Load Animation Frames
-
-CR Output Schedule To File
-
-CR Load Schedule From File
-
-CR Load Flow Frames
-
-CR Output Flow Frames
+| CR Load Animation Frames | CR Load Flow Frames | CR Output Flow Frames |
 
 ## Utlity Nodes
-CR Debatch Frames
-
-CR Text List To String
-
-CR Current Frame
+| CR Debatch Frames | CR Current Frame |
