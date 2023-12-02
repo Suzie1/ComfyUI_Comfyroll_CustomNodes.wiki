@@ -38,6 +38,6 @@ CR Output Schedule To File | CR Load Schedule From File | CR Schedule Input Swit
 
 [Animation Utility Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Animation-Utility-Nodes)
 
-| | |
-| --- | --- |
-| CR Debatch Frames | CR Current Frame |
+| | | |
+| --- | --- | --- |
+| CR Debatch Frames | CR Current Frame | CR Input Text List |
