@@ -23,6 +23,7 @@
 > * [Prompt Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Prompt-Nodes)
 > * [Interpolation Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Interpolation-Nodes)
 > * [IO Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/IO-Nodes)
+> * [Animation Utility Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Animation-Utility-Nodes)
 * [Utility Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Utility-Nodes)
 > * [Logic Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Logic-Nodes)
 > * [Process Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Process-Nodes)
