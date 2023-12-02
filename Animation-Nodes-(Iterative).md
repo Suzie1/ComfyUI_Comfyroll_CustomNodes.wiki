@@ -1,3 +1,10 @@
+[Schedule Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Schedule-Nodes)
+
+| | | |
+| --- | --- | --- |
+| CR Simple Schedule | CR Central Schedule | CR Combine Schedules | 
+CR Output Schedule To File | CR Load Schedule From File | CR Schedule Input Switch |
+
 ## List Nodes
 
 | | | |
