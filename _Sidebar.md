@@ -10,6 +10,7 @@
 * [Animation Nodes (Iterative)](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Animation-Nodes-(Iterative))
 > * [Schedule Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Schedule-Nodes)
 > * [Scheduler Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Scheduler-Nodes)
+> * [Prompt Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Prompt-Nodes)
 * [Model Merge Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Model-Merge-Nodes)
 * [Upscale Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Upscale-Nodes)
 * [XY Grid Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/XY-Grid-Nodes)
