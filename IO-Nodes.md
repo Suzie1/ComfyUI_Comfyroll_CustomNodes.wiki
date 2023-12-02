@@ -1,4 +1,7 @@
 ### CR Load Animation Frames
+
+![load anim frames](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/6402d628-d7f4-4397-94fc-92c02f5030c3)
+
 ***
 ### CR Load Flow Frames
 ***
