@@ -1,10 +1,10 @@
 ### CR Upscale Image
 
 **Input Parameters**
-| Parameter          | Description                                             | Type   | Arguments                                                                                         |
+| Parameter          | Description                                             | Type   | Options                                                                                         |
 | :------------------ | :------------------------------------------------------ | :----- | :------------------------------------------------------------------------------------------------- |
 | `image`            | Input image to be upscaled.                             | IMAGE  | -                                                                                                |
-| `upscale_model`    | Upscale model path.                                     | List of model names   | `folder_paths.get_filename_list("upscale_models")`                                               |
+| `upscale_model`    | List of upscale models.                                     | COMBO   | -                                               |
 | `mode`             | Mode of operation, either "rescale" or "resize".        | COMBO   | `rescale` `resize`                                                                        |
 | `rescale_factor`   | Factor by which the image should be rescaled.           | FLOAT  | "default": 2, "min": 0.01, "max": 16.0, "step": 0.01                                           |
 | `resize_width`     | Width to resize the image.                               | INT    | "default": 1024, "min": 1, "max": 48000, "step": 1                                              |
@@ -18,16 +18,16 @@
 ### CR Multi Upscale Stack
 
 **Input Parameters**
-| Parameter           | Description                                             | Type   | Arguments                                                                                         |
+| Parameter           | Description                                             | Type   | Options                                                                                         |
 | :------------------- | :------------------------------------------------------ | :----- | :------------------------------------------------------------------------------------------------- |
 | `switch_1`          | Switch for option 1.                                    | COMBO   | `On` `Off`                                                                                 |
-| `upscale_model_1`   | Upscale model for option 1.                             | List of model names   | `folder_paths.get_filename_list("upscale_models")`                                                                                     |
+| `upscale_model_1`   | Upscale model for option 1.                             | COMBO   | -                                                                                     |
 | `rescale_factor_1`  | Rescale factor for option 1.                            | FLOAT  | "default": 2, "min": 0.01, "max": 16.0, "step": 0.01                                          |
 | `switch_2`          | Switch for option 2.                                    | COMBO   | `On` `Off`                                                                                  |
-| `upscale_model_2`   | Upscale model for option 2.                             | List of model names   | `folder_paths.get_filename_list("upscale_models")`                                                                                     |
+| `upscale_model_2`   | Upscale model for option 2.                             | COMBO   | -                                                                                     |
 | `rescale_factor_2`  | Rescale factor for option 2.                            | FLOAT  | "default": 2, "min": 0.01, "max": 16.0, "step": 0.01                                          |
 | `switch_3`          | Switch for option 3.                                    | COMBO   | `On` `Off`                                                                                  |
-| `upscale_model_3`   | Upscale model for option 3.                             | List of model names   |  `folder_paths.get_filename_list("upscale_models")`                                                                                    |
+| `upscale_model_3`   | Upscale model for option 3.                             | COMBO   |  -                                                                                    |
 | `rescale_factor_3`  | Rescale factor for option 3.                            | FLOAT  | "default": 2, "min": 0.01, "max": 16.0, "step": 0.01                                         |
 
 ***
