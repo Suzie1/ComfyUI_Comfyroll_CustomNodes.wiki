@@ -1,5 +1,6 @@
 ### CR Upscale Image
 
+**Input Parameters**
 | Parameter          | Description                                             | Type   | Arguments                                                                                         |
 | :------------------ | :------------------------------------------------------ | :----- | :------------------------------------------------------------------------------------------------- |
 | `image`            | Input image to be upscaled.                             | IMAGE  | -                                                                                                |
@@ -16,6 +17,7 @@
 ***
 ### CR Multi Upscale Stack
 
+**Input Parameters**
 | Parameter           | Description                                             | Type   | Arguments                                                                                         |
 | :------------------- | :------------------------------------------------------ | :----- | :------------------------------------------------------------------------------------------------- |
 | `switch_1`          | Switch for option 1.                                    | COMBO   | `On` `Off`                                                                                 |
@@ -31,6 +33,7 @@
 ***
 ### CR Apply Multi Upscale
 
+**Input Parameters**
 | Parameter           | Description                                        | Type              | Arguments                                                                                        |
 | :------------------- | :------------------------------------------------- | :---------------- | :----------------------------------------------------------------------------------------------- |
 | `image`             | Input image to be upscaled.                        | IMAGE             | -                                                                                               |
