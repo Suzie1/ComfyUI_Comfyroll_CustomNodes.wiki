@@ -7,7 +7,7 @@
 | `mode`             | Mode of operation, either "rescale" or "resize".        | COMBO   | `rescale` `resize`                                                                        |
 | `rescale_factor`   | Factor by which the image should be rescaled.           | FLOAT  | "default": 2, "min": 0.01, "max": 16.0, "step": 0.01                                           |
 | `resize_width`     | Width to resize the image.                               | INT    | "default": 1024, "min": 1, "max": 48000, "step": 1                                              |
-| `resampling_method`| Resampling method for image processing.                 | COMBO   | `resampling_methods`                                                                         |
+| `resampling_method`| Resampling method for image processing.                 | COMBO   | `lanczos` `nearest` `bilinear` `bicubic`                                                                         |
 | `supersample`      | Boolean indicating whether to supersample the image.    | COMBO   | `true` `false`                                                                           |
 | `rounding_modulus` | Modulus used for rounding during the upscale process.    | INT    | "default": 8, "min": 8, "max": 1024, "step": 8                                                |
 
