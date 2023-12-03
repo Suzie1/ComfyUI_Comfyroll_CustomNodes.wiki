@@ -34,4 +34,11 @@
 ***
 ### CR Apply LoRA Stack
 
+| Parameter       | Description                           | Type         | Arguments             |
+| :-------------- | :------------------------------------ | :----------- | :--------------------- |
+| `model`         | Model for processing.     | MODEL        | -                     |
+| `clip`          | Clip for processing.      | CLIP         | -                     |
+| `lora_stack`    | Lora stack.  | LORA_STACK   | -                     |
+
 ![Efficiency_Compability](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/3091bd92-74b3-455c-b85e-a0f284d685b3)
+
