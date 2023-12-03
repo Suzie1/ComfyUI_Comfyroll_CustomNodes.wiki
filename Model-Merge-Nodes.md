@@ -12,7 +12,7 @@ This node provides a convenient way to configure the process of merging multiple
 | `switch_2`        | Switch for option 2.                                | COMBO   | `Off` `On`                                                                                  |
 | `ckpt_name2`      | Checkpoint name for option 2.                       | List of checkpoint files | -                                                                          |
 | `model_ratio2`    | Model ratio for option 2.                           | FLOAT  | "default": 1.0, "min": -100.0, "max": 100.0, "step": 0.01                                       |
-| `clip_ratio2`     | Clip ratio for option 2.                            | FLOAT  | {"default": 1.0, "min": -100.0, "max": 100.0, "step": 0.01                                       |
+| `clip_ratio2`     | Clip ratio for option 2.                            | FLOAT  | "default": 1.0, "min": -100.0, "max": 100.0, "step": 0.01                                       |
 | `switch_3`        | Switch for option 3.                                | COMBO   | `Off` `On`                                                                                  |
 | `ckpt_name3`      | Checkpoint name for option 3.                       | List of checkpoint files | -                                                                          |
 | `model_ratio3`    | Model ratio for option 3.                           | FLOAT  | "default": 1.0, "min": -100.0, "max": 100.0, "step": 0.01                                       |
