@@ -1,5 +1,7 @@
 ### CR Model Stack
 
+This node provides a convenient way to configure the process of merging multiple models into a new model.
+
 **Input Parameters**
 | Parameter         | Description                                        | Type   | Arguments                                                                                        |
 | :----------------- | :------------------------------------------------- | :----- | :----------------------------------------------------------------------------------------------- |
