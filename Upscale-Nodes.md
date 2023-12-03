@@ -38,7 +38,7 @@
 | :------------------- | :------------------------------------------------- | :---------------- | :----------------------------------------------------------------------------------------------- |
 | `image`             | Input image to be upscaled.                        | IMAGE             | -                                                                                               |
 | `resampling_method` | Resampling method for image processing.            | List              | `lanczos` `nearest` `bilinear` `bicubic`                                                                            |
-| `supersample`       | Boolean indicating whether to supersample the image. | List of ["true", "false"] | `true` `false`                                                                         |
+| `supersample`       | Boolean indicating whether to supersample the image. | COMBO | `true` `false`                                                                         |
 | `rounding_modulus`  | Modulus used for rounding during the upscale process. | INT             | "default": 8, "min": 8, "max": 1024, "step": 8                                                |
 | `upscale_stack`     | Upscale stack for specialized upscaling.           | UPSCALE_STACK     | -                                                                                               |
 
