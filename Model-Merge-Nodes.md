@@ -1,5 +1,6 @@
 ### CR Model Stack
 
+**Input Parameters**
 | Parameter         | Description                                        | Type   | Arguments                                                                                        |
 | :----------------- | :------------------------------------------------- | :----- | :----------------------------------------------------------------------------------------------- |
 | `switch_1`        | Switch for option 1.                                | COMBO   | `Off` `On`                                                                                 |
@@ -18,6 +19,7 @@
 ***
 ### CR Apply Model Merge
 
+**Input Parameters**
 | Parameter           | Description                                        | Type             | Arguments                                                                                        |
 | :------------------- | :------------------------------------------------- | :--------------- | :----------------------------------------------------------------------------------------------- |
 | `model_stack`       | Model stack for specialized stacking.               | MODEL_STACK      | -                                                                                               |
