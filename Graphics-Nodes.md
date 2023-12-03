@@ -3,7 +3,7 @@
 
 | | | |
 | --- | --- | --- |
-| [CR Halftone Grid](../Pattern-Nodes#cr-halftone-grid) | [CR Color Bars](../Pattern-Nodes#cr-color-bars) | CR Style Bars |
+| CR Halftone Grid | CR Color Bars | CR Style Bars |
 | CR Checker Pattern | CR Polygons | CR Color Gradient |
 | CR Radial Gradiant | CR Starburst Lines | CR Starburst Colors |
 
