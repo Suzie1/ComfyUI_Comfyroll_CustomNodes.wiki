@@ -10,7 +10,7 @@
 | `resampling_method`| Resampling method for image processing.                 | List   | `resampling_methods`                                                                         |
 | `supersample`      | Boolean indicating whether to supersample the image.    | List   | `true` `false`                                                                           |
 | `rounding_modulus` | Modulus used for rounding during the upscale process.    | INT    | "default": 8, "min": 8, "max": 1024, "step": 8                                                |
-                                           |
+
 ![upscale1](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/8bb68903-2071-4a38-9314-f5d1cf33946f)
 
 ***
