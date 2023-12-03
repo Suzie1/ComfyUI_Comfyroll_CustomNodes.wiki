@@ -24,10 +24,10 @@ This node provides a convenient way to configure the process of merging multiple
 **Input Parameters**
 | Parameter           | Description                                        | Type             | Arguments                                                                                        |
 | :------------------- | :------------------------------------------------- | :--------------- | :----------------------------------------------------------------------------------------------- |
-| `model_stack`       | Model stack for specialized stacking.               | MODEL_STACK      | -                                                                                               |
+| `model_stack`       | Model stack for stacking.               | MODEL_STACK      | -                                                                                               |
 | `merge_method`      | Method for merging models.                          | COMBO             | `Recursive` `Weighted`                                                                                 |
 | `normalise_ratios`  | Indicator for normalizing ratios.                   | COMBO | `Yes` `No`                                                                               |
-| `weight_factor`     | Weight factor for merging models (Type: FLOAT, Default: 1.0, Min: 0.0, Max: 1.0, Step: 0.01). | FLOAT  | "default": 1.0, "min": 0.0, "max": 1.0, "step": 0.01                                        |
+| `weight_factor`     | Weight factor for merging models. | FLOAT  | default: 1.0, min: 0.0, max: 1.0, step: 0.01                                        |
 
 
 ![Model_Merge](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/cfda4861-a04e-4bdb-9115-7bf8b8a0ffb3)
