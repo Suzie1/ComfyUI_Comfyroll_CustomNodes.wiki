@@ -9,9 +9,9 @@
 | `model`             | Model for processing.                  | MODEL  | -                                                                                               |
 | `clip`              | Clip for processing.                   | CLIP   | -                                                                                               |
 | `switch`            | Switch for option.                                 | COMBO   | `On` `Off`                                                                                 |
-| `lora_name`         | Lora name for processing.              | List of filenames | -                                                                          |
-| `strength_model`    | Strength factor for the model | FLOAT  | "default": 1.0, "min": -10.0, "max": 10.0, "step": 0.01                                      |
-| `strength_clip`     | Strength factor for the clip | FLOAT  | "default": 1.0, "min": -10.0, "max": 10.0, "step": 0.01                                       |
+| `lora_name`         | Lora name for processing.              | COMBO  | -                                                                          |
+| `strength_model`    | Strength factor for the model | FLOAT  | default: 1.0, min: -10.0, max: 10.0, step: 0.01                                      |
+| `strength_clip`     | Strength factor for the clip | FLOAT  | default: 1.0, min: -10.0, max: 10.0, step: 0.01                                       |
 
 
 ***
@@ -22,16 +22,16 @@
 | :------------------ | :------------------------------------------------- | :----- | :----------------------------------------------------------------------------------------------- |
 | `switch_1`         | Switch for option 1.                                | COMBO   | `Off` `On`                                                                                 |
 | `lora_name_1`      | Lora name for option 1.                            | COMBO     | -                                                                          |
-| `model_weight_1`   | Model weight for option 1 | FLOAT  | "default": 1.0, "min": -10.0, "max": 10.0, "step": 0.01                                      |
-| `clip_weight_1`    | Clip weight for option 1 | FLOAT  | "default": 1.0, "min": -10.0, "max": 10.0, "step": 0.01                                       |
+| `model_weight_1`   | Model weight for option 1 | FLOAT  | default: 1.0, min: -10.0, max: 10.0, step: 0.01                                      |
+| `clip_weight_1`    | Clip weight for option 1 | FLOAT  | default: 1.0, min: -10.0, max: 10.0, step: 0.01                                       |
 | `switch_2`         | Switch for option 2.                                | COMBO   | `Off` `On`                                                                                 |
 | `lora_name_2`      | Lora name for option 2.                            | COMBO     | -                                                                         |
-| `model_weight_2`   | Model weight for option 2 | FLOAT  | "default": 1.0, "min": -10.0, "max": 10.0, "step": 0.01                                       |
-| `clip_weight_2`    | Clip weight for option 2 | FLOAT  | "default": 1.0, "min": -10.0, "max": 10.0, "step": 0.01                                       |
+| `model_weight_2`   | Model weight for option 2 | FLOAT  | default: 1.0, min: -10.0, max: 10.0, step: 0.01                                       |
+| `clip_weight_2`    | Clip weight for option 2 | FLOAT  | default: 1.0, min: -10.0, max: 10.0, step: 0.01                                       |
 | `switch_3`         | Switch for option 3.                                | COMBO   | `Off` `On`                                                                                 |
 | `lora_name_3`      | Lora name for option 3.                            | COMBO     | -                                                                          |
-| `model_weight_3`   | Model weight for option 3 | FLOAT  | "default": 1.0, "min": -10.0, "max": 10.0, "step": 0.01                                       |
-| `clip_weight_3`    | Clip weight for option 3 | FLOAT  | "default": 1.0, "min": -10.0, "max": 10.0, "step": 0.01                                       |
+| `model_weight_3`   | Model weight for option 3 | FLOAT  | default: 1.0, min: -10.0, max: 10.0, step: 0.01                                       |
+| `clip_weight_3`    | Clip weight for option 3 | FLOAT  | default: 1.0, min: -10.0, max: 10.0, step: 0.01                                       |
 
 ***
 ### CR Apply LoRA Stack
