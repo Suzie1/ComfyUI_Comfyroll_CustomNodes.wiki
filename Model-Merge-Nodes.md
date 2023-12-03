@@ -3,7 +3,7 @@
 This node provides a convenient way to configure the process of merging multiple models into a new model.
 
 **Input Parameters**
-| Parameter         | Description                                        | Type   | Arguments                                                                                        |
+| Parameter         | Description                                        | Type   | Options                                                                                        |
 | :----------------- | :------------------------------------------------- | :----- | :----------------------------------------------------------------------------------------------- |
 | `switch_1`        | Switch for option 1.                                | COMBO   | `Off` `On`                                                                                 |
 | `ckpt_name1`      | Checkpoint name for option 1.                       | COMBO | -                                                                          |
@@ -22,7 +22,7 @@ This node provides a convenient way to configure the process of merging multiple
 ### CR Apply Model Merge
 
 **Input Parameters**
-| Parameter           | Description                                        | Type             | Arguments                                                                                        |
+| Parameter           | Description                                        | Type             | Options                                                                                        |
 | :------------------- | :------------------------------------------------- | :--------------- | :----------------------------------------------------------------------------------------------- |
 | `model_stack`       | Model stack for stacking.               | MODEL_STACK      | -                                                                                               |
 | `merge_method`      | Method for merging models.                          | COMBO             | `Recursive` `Weighted`                                                                                 |
