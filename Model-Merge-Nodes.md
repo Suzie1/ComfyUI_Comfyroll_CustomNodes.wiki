@@ -6,17 +6,17 @@ This node provides a convenient way to configure the process of merging multiple
 | Parameter         | Description                                        | Type   | Arguments                                                                                        |
 | :----------------- | :------------------------------------------------- | :----- | :----------------------------------------------------------------------------------------------- |
 | `switch_1`        | Switch for option 1.                                | COMBO   | `Off` `On`                                                                                 |
-| `ckpt_name1`      | Checkpoint name for option 1.                       | List of checkpoint files | -                                                                          |
-| `model_ratio1`    | Model ratio for option 1.                           | FLOAT  | "default": 1.0, "min": -100.0, "max": 100.0, "step": 0.01                                       |
-| `clip_ratio1`     | Clip ratio for option 1.                            | FLOAT  | "default": 1.0, "min": -100.0, "max": 100.0, "step": 0.01                                       |
+| `ckpt_name1`      | Checkpoint name for option 1.                       | COMBO | -                                                                          |
+| `model_ratio1`    | Model ratio for option 1.                           | FLOAT  | default: 1.0, min: -100.0, max: 100.0, step: 0.01                                       |
+| `clip_ratio1`     | Clip ratio for option 1.                            | FLOAT  | default: 1.0, min: -100.0, max: 100.0, step: 0.01                                       |
 | `switch_2`        | Switch for option 2.                                | COMBO   | `Off` `On`                                                                                  |
-| `ckpt_name2`      | Checkpoint name for option 2.                       | List of checkpoint files | -                                                                          |
-| `model_ratio2`    | Model ratio for option 2.                           | FLOAT  | "default": 1.0, "min": -100.0, "max": 100.0, "step": 0.01                                       |
-| `clip_ratio2`     | Clip ratio for option 2.                            | FLOAT  | "default": 1.0, "min": -100.0, "max": 100.0, "step": 0.01                                       |
+| `ckpt_name2`      | Checkpoint name for option 2.                       | COMBO | -                                                                          |
+| `model_ratio2`    | Model ratio for option 2.                           | FLOAT  | default: 1.0, min: -100.0, max: 100.0, step: 0.01                                       |
+| `clip_ratio2`     | Clip ratio for option 2.                            | FLOAT  | default: 1.0, min: -100.0, max: 100.0, step: 0.01                                       |
 | `switch_3`        | Switch for option 3.                                | COMBO   | `Off` `On`                                                                                  |
-| `ckpt_name3`      | Checkpoint name for option 3.                       | List of checkpoint files | -                                                                          |
-| `model_ratio3`    | Model ratio for option 3.                           | FLOAT  | "default": 1.0, "min": -100.0, "max": 100.0, "step": 0.01                                       |
-| `clip_ratio3`     | Clip ratio for option 3.                            | FLOAT  | "default": 1.0, "min": -100.0, "max": 100.0, "step": 0.01                                       |
+| `ckpt_name3`      | Checkpoint name for option 3.                       | COMBO | -                                                                          |
+| `model_ratio3`    | Model ratio for option 3.                           | FLOAT  | default: 1.0, min: -100.0, max: 100.0, step: 0.01                                       |
+| `clip_ratio3`     | Clip ratio for option 3.                            | FLOAT  | default: 1.0, min: -100.0, max: 100.0, step: 0.01                                       |
 
 ***
 ### CR Apply Model Merge
