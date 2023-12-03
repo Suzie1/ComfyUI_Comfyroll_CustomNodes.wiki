@@ -3,6 +3,7 @@
 
 ### CR Load LoRA
 
+**Input Parameters**
 | Parameter           | Description                                        | Type   | Arguments                                                                                        |
 | :------------------- | :------------------------------------------------- | :----- | :----------------------------------------------------------------------------------------------- |
 | `model`             | Model for processing.                  | MODEL  | -                                                                                               |
@@ -16,6 +17,7 @@
 ***
 ### CR LoRA Stack
 
+**Input Parameters**
 | Parameter          | Description                                        | Type   | Arguments                                                                                        |
 | :------------------ | :------------------------------------------------- | :----- | :----------------------------------------------------------------------------------------------- |
 | `switch_1`         | Switch for option 1.                                | COMBO   | `Off` `On`                                                                                 |
@@ -34,6 +36,7 @@
 ***
 ### CR Apply LoRA Stack
 
+**Input Parameters**
 | Parameter       | Description                           | Type         | Arguments             |
 | :-------------- | :------------------------------------ | :----------- | :--------------------- |
 | `model`         | Model for processing.     | MODEL        | -                     |
