@@ -21,3 +21,6 @@
 ### CR Image Pipe Out
 ***
 ### CR Pipe Switch
+
+The Pipe switch can be used to switch any size of pipe as long as it uses the PIPE data type.
+Pipe sizes cannot currently be mixed.
