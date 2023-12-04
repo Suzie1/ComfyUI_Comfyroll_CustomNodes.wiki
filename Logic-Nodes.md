@@ -1,6 +1,8 @@
 
 ![custom_nodes_image9](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/cbb1e7d8-5cce-4e82-895a-5378c08d8a09)
 
+The node name and labels on inputs can be edited via the GUI, if you want to customise the nodes.
+
 ### CR Image Input Switch
 
 ![CR Image Input Switch](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/35bea82d-4ff6-4ee1-9254-8c3f9a64a4eb)
