@@ -1,5 +1,5 @@
 
-🌈 [Pattern Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Pattern-Nodes)
+🌈 [Pattern Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/Pattern-Nodes)
 
 | | | |
 | --- | --- | --- |
@@ -7,32 +7,32 @@
 | CR Checker Pattern | CR Polygons | CR Color Gradient |
 | CR Radial Gradiant | CR Starburst Lines | CR Starburst Colors |
 
-🔤 [Text Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Text-Nodes)
+🔤 [Text Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/Text-Nodes)
 
 | | | | |
 | --- | --- | --- | --- |
 | CR Overlay Text | CR Draw Text | CR Mask Text | CR Composite Text |
 
-👽 [Template Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Template-Nodes)
+👽 [Template Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/Template-Nodes)
 
 | | |
 | --- | --- |
 | CR Simple Meme Template | Comic Panel Templates | 
 
-🎨 [Filter Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Filter-Nodes)
+🎨 [Filter Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/Filter-Nodes)
 
 | | |
 | --- | --- |
 | CR Color Tint | CR Halftone Filter | 
 
-🌁 [Layout Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Layout-Nodes)
+🌁 [Layout Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/Layout-Nodes)
 
 | | | |
 | --- | --- | --- |
 | CR Image Panel | CR Page Layout | CR Image Grid Panel |
 | CR Image Border | CR Color Panel | CR Simple Text Panel |
 
-🔧 [Graphics Utility Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Graphics-Utility-Nodes)
+🔧 [Graphics Utility Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/Graphics-Utility-Nodes)
 
 | | |
 | --- | --- |
