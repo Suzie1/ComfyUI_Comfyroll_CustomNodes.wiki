@@ -1,11 +1,11 @@
-📋 [Schedule Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Schedule-Nodes)
+📋 [Schedule Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/Schedule-Nodes)
 
 | | | |
 | --- | --- | --- |
 | CR Simple Schedule | CR Central Schedule | CR Combine Schedules | 
 CR Output Schedule To File | CR Load Schedule From File | CR Schedule Input Switch |
 
-📑 [Scheduler Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Scheduler-Nodes)
+📑 [Scheduler Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/Scheduler-Nodes)
 
 | | |
 | --- | --- |
@@ -14,7 +14,7 @@ CR Output Schedule To File | CR Load Schedule From File | CR Schedule Input Swit
 | CR Value Scheduler | CR Text Scheduler |
 | CR Load Scheduled Models | CR Load Scheduled LoRAs |
 
-♻️ [Cycler Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Cycler-Nodes)
+♻️ [Cycler Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/Cycler-Nodes)
 
 | | |
 | --- | --- |
@@ -22,7 +22,7 @@ CR Output Schedule To File | CR Load Schedule From File | CR Schedule Input Swit
 | CR Cycle Text | CR Cycle Text Simple |
 | CR Cycle Images | CR Cycle Images Simple |
 
-📃 [List Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/List-Nodes)
+📃 [List Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/List-Nodes)
 
 | | |
 | --- | --- |
@@ -30,7 +30,7 @@ CR Output Schedule To File | CR Load Schedule From File | CR Schedule Input Swit
 | CR Text List | CR Text List Simple | 
 | CR Image List | CR Image List Simple | 
 
-📝 [Prompt Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Prompt-Nodes)
+📝 [Prompt Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/Prompt-Nodes)
 
 | | |
 | --- | --- |
@@ -39,7 +39,7 @@ CR Output Schedule To File | CR Load Schedule From File | CR Schedule Input Swit
 | CR Keyframe List | CR Encode Scheduled Prompts |
 | CR Load Prompt Style | | 
 
-🔢 [Interpolation Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/Interpolation-Nodes)
+🔢 [Interpolation Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/Interpolation-Nodes)
 
 | | |
 | --- | --- |
@@ -47,7 +47,7 @@ CR Output Schedule To File | CR Load Schedule From File | CR Schedule Input Swit
 | CR Increment Float | CR Increment Integer | 
 | CR Interpolate Latents | | 
 
-⌨️ [IO Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki/IO-Nodes)
+⌨️ [IO Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/IO-Nodes)
 
 | | | |
 | --- | --- | --- |
