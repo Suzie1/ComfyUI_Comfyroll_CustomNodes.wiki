@@ -33,6 +33,14 @@
 | current_frame  | Current Frame         | INT    | default: 0.0, min: 0.0, max: 9999.0, step: 1.0} |
 ***
 ### CR Value Scheduler
+| parameter         | description        | type   | arguments                                          |
+| :---------------- | :----------------- | :----- | :------------------------------------------------- |
+| mode              | Mode               |        | modes                                              |
+| current_frame     | Current Frame      | INT    | default: 0.0, min: 0.0, max: 9999.0, step: 1.0} |
+| schedule_alias    | Schedule Alias     | STRING | default: "", multiline: False                |
+| default_value     | Default Value      | FLOAT  | default: 1.0, min: -9999.0, max: 9999.0, step: 0.01} |
+| schedule_format   | Schedule Format    |        | `CR` `Deforum`                                  |
+| schedule          | Schedule           | SCHEDULE |                                                |
 ***
 ### CR Text Scheduler
 ***
