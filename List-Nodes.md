@@ -44,9 +44,16 @@
 | text_5    | Text 5      | STRING | multiline: False, default: ""    |
 | alias5    | Alias 5     | STRING | multiline: False, default: ""    |
 | text_list | Text List   | text_LIST |           |
-
 ***
 ### CR Text List Simple
+| parameter         | description      | type               | arguments                                      |
+| :---------------- | :--------------- | :----------------- | :--------------------------------------------- |
+| text_1            | Text 1           | STRING             | multiline: False, default: ""             |
+| text_2            | Text 2           | STRING             | multiline: False, default: ""             |
+| text_3            | Text 3           | STRING             | multiline: False, default: ""             |
+| text_4            | Text 4           | STRING             | multiline: False, default: ""             |
+| text_5            | Text 5           | STRING             | multiline: False, default: ""             |
+| text_list_simple  | Text List Simple | TEXT_LIST_SIMPLE   |                                                |
 ***
 ### CR Image List
 ***
