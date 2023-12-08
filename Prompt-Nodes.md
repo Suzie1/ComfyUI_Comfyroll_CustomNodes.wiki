@@ -1,4 +1,29 @@
 ### CR Prompt List
+| parameter           | description        | type              | arguments                                      |
+| :------------------- | :----------------- | :---------------- | :--------------------------------------------- |
+| keyframe_interval   | Keyframe Interval  | INT               | default: 30, min: 0, max: 999, step: 1 |
+| loops               | Loops              | INT               | default: 1, min: 1, max: 100            |
+| prompt_1            | Prompt 1           | STRING            | multiline: True, default: "prompt"       |
+| transition_type1    | Transition Type 1  | COMBO             | `Default`                                      |
+| transition_speed1   | Transition Speed 1 | COMBO             | `Default`                                      |
+| transition_profile1 | Transition Profile1| COMBO             | `Default`                                      |
+| prompt_2            | Prompt 2           | STRING            | multiline: True, default: "prompt"       |
+| transition_type2    | Transition Type 2  | COMBO             | `Default`                                      |
+| transition_speed2   | Transition Speed 2 | COMBO             | `Default`                                      |
+| transition_profile2 | Transition Profile2| COMBO             | `Default`                                      |
+| prompt_3            | Prompt 3           | STRING            | multiline: True, default: "prompt"       |
+| transition_type3    | Transition Type 3  | COMBO             | `Default`                                      |
+| transition_speed3   | Transition Speed 3 | COMBO             | `Default`                                      |
+| transition_profile3 | Transition Profile3| COMBO             | `Default`                                      |
+| prompt_4            | Prompt 4           | STRING            | multiline: True, default: "prompt"       |
+| transition_type4    | Transition Type 4  | COMBO             | `Default`                                      |
+| transition_speed4   | Transition Speed 4 | COMBO             | `Default`                                      |
+| transition_profile4 | Transition Profile4| COMBO             | `Default`                                      |
+| prompt_5            | Prompt 5           | STRING            | multiline: True, default: "prompt"       |
+| transition_type5    | Transition Type 5  | COMBO             | `Default`                                      |
+| transition_speed5   | Transition Speed 5 | COMBO             | `Default`                                      |
+| transition_profile5 | Transition Profile5| COMBO             | `Default`                                      |
+| prompt_list    | Prompt List   | PROMPT_LIST  |                |
 ***
 ### CR Prompt List Keyframes
 ***
