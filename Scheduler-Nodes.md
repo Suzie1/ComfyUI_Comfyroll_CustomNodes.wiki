@@ -39,7 +39,7 @@
 | current_frame     | Current Frame      | INT    | default: 0.0, min: 0.0, max: 9999.0, step: 1.0 |
 | schedule_alias    | Schedule Alias     | STRING | default: "", multiline: False                |
 | default_value     | Default Value      | FLOAT  | default: 1.0, min: -9999.0, max: 9999.0, step: 0.01 |
-| schedule_format   | Schedule Format    |        | `CR` `Deforum`                                  |
+| schedule_format   | Schedule Format    | COMBO  | `CR` `Deforum`                                  |
 | schedule          | Schedule           | SCHEDULE |                                                |
 ***
 ### CR Text Scheduler
@@ -49,7 +49,7 @@
 | current_frame     | Current Frame      | INT    | default: 0.0, min: 0.0, max: 9999.0, step: 1.0} |
 | schedule_alias    | Schedule Alias     | STRING | default: "", multiline: False                |
 | default_text      | Default Text       | STRING | multiline: False, default: "default text"    |
-| schedule_format   | Schedule Format    |        | `CR` `Deforum`                                  |
+| schedule_format   | Schedule Format    | COMBO  | `CR` `Deforum`                                  |
 | schedule          | Schedule           | SCHEDULE |                                               |
 
 ***
