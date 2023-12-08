@@ -59,6 +59,12 @@
 | keyframe_format   | Keyframe Format     | COMBO | `Deforum` `CR`                |
 ***
 ### CR Encode Scheduled Prompts
+| parameter      | description       | type  | arguments                                     |
+| :------------- | :---------------- | :---- | :-------------------------------------------- |
+| clip           | Clip              | CLIP  |                                              |
+| current_prompt | Current Prompt    | STRING| multiline: True                           |
+| next_prompt    | Next Prompt       | STRING| multiline: True                           |
+| weight         | Weight            | FLOAT | default: 0.0, min: -9999.0, max: 9999.0, step: 0.01 |
 ***
 ### CR Load Prompt Style
 
