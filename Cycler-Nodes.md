@@ -30,6 +30,19 @@
 | current_frame    | Current Frame      | INT       | default: 0.0, min: 0.0, max: 9999.0, step: 1.0 |
 ***
 ### CR Cycle Text Simple
+| parameter        | description        | type   | arguments                                          |
+| :--------------- | :----------------- | :----- | :------------------------------------------------- |
+| mode             | Mode               | COMBO  | `Sequential`                                       |
+| frame_interval   | Frame Interval     | INT    | default: 30, min: 0, max: 999, step: 1   |
+| loops            | Loops              | INT    | default: 1, min: 1, max: 1000               |
+| current_frame    | Current Frame      | INT    | default: 0.0, min: 0.0, max: 9999.0, step: 1.0 |
+| text_1            | Text 1               | STRING | multiline: False, default: ""               |
+| text_2            | Text 2               | STRING | {multiline: False, default: ""               |
+| text_3            | Text 3               | STRING | multiline: False, default: ""               |
+| text_4            | Text 4               | STRING | multiline: False, default: ""               |
+| text_5            | Text 5               | STRING | multiline: False, default: ""               |
+| text_list_simple  | Text List Simple     | TEXT_LIST_SIMPLE |                                    |
+
 ***
 ### CR Cycle Images
 ***
