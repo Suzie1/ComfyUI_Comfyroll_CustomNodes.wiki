@@ -1,7 +1,7 @@
 ### CR Prompt Scheduler
 | parameter           | description                   | type   | arguments                                          |
 | :------------------ | :---------------------------- | :----- | :------------------------------------------------- |
-| mode               | Mode                          |        | modes                                              |
+| mode               | Mode                          | COMBO   | `Default Prompt` `Keyframe List` `Schedule`    |
 | current_frame      | Current Frame                 | INT    | default: 0.0, min: 0.0, max: 9999.0, step: 1.0 |
 | default_prompt     | Default Prompt                | STRING | multiline: False, default: "default prompt"  |
 | schedule_format    | Schedule Format               | COMBO  | `CR` `Deforum`                                  |
