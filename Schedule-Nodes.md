@@ -20,9 +20,14 @@
 | schedule_alias3    | Schedule alias 3                               | STRING | multiline: False, default: ""                |
 | schedule_format    | Schedule format                                | COMBO  | ["CR", "Deforum"]                                  |
 | schedule           | Schedule                                       |        |                                              |
-
 ***
 ### CR Combine Schedules
+| parameter      | description     | type     | arguments  |
+| :------------- | :-------------- | :------- | :--------- |
+| schedule_1     | Schedule 1      | SCHEDULE |            |
+| schedule_2     | Schedule 2      | SCHEDULE |            |
+| schedule_3     | Schedule 3      | SCHEDULE |            |
+| schedule_4     | Schedule 4      | SCHEDULE |            |
 ***
 ### CR Output Schedule To File
 ***
