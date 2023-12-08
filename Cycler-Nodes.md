@@ -42,11 +42,29 @@
 | text_4            | Text 4               | STRING | multiline: False, default: ""               |
 | text_5            | Text 5               | STRING | multiline: False, default: ""               |
 | text_list_simple  | Text List Simple     | TEXT_LIST_SIMPLE |                                    |
-
 ***
 ### CR Cycle Images
+| parameter        | description        | type      | arguments                                          |
+| :--------------- | :----------------- | :-------- | :------------------------------------------------- |
+| mode             | Mode               |  COMBO    | `Sequential`                                        |
+| image_list       | Image List         | IMAGE_LIST|                                                    |
+| frame_interval   | Frame Interval     | INT       | default: 30, min: 0, max: 999, step: 1   |
+| loops            | Loops              | INT       | default: 1, min: 1, max: 1000               |
+| current_frame    | Current Frame      | INT       | default: 0.0, min: 0.0, max: 9999.0, step: 1.0 |
 ***
 ### CR Cycle Images Simple
+| parameter        | description        | type   | arguments                                          |
+| :--------------- | :----------------- | :----- | :------------------------------------------------- |
+| mode             | Mode               | COMBO  | `Sequential`                                       |
+| frame_interval   | Frame Interval     | INT    | default: 30, min: 0, max: 999, step: 1   |
+| loops            | Loops              | INT    | default: 1, min: 1, max: 1000               |
+| current_frame    | Current Frame      | INT    | default: 0.0, min: 0.0, max: 9999.0, step: 1.0 |
+| image_1            | Image 1            | IMAGE              |                         |
+| image_2            | Image 2            | IMAGE              |                         |
+| image_3            | Image 3            | IMAGE              |                         |
+| image_4            | Image 4            | IMAGE              |                         |
+| image_5            | Image 5            | IMAGE              |                         |
+| image_list_simple  | Image List Simple  | IMAGE_LIST_SIMPLE  |                         |
 
 Images:
 
