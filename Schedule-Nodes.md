@@ -36,9 +36,13 @@
 | file_name          | File name                                       | STRING   | multiline: False, default: ""                 |
 | file_extension     | File extension                                  | COMBO    | `txt` `csv`                                    |
 | schedule           | Schedule                                        | SCHEDULE |                                                    |
-
 ***
 ### CR Load Schedule From File
+| parameter          | description         | type   | arguments                                          |
+| :----------------- | :------------------ | :----- | :------------------------------------------------- |
+| input_file_path    | Input file path     | STRING | multiline: False, default: ""                 |
+| file_name          | File name           | STRING | multiline: False, default: ""                 |
+| file_extension     | File extension      | COMBO  | `txt` `csv`                                    |
 ***
 ### CR Schedule Input Switch
 
