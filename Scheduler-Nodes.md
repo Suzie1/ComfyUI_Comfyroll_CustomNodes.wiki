@@ -7,7 +7,7 @@
 | schedule_format    | Schedule Format               | COMBO  | `CR` `Deforum`                                  |
 | interpolate_prompt | Interpolate Prompt            | COMBO  | `Yes` `No`                                      |
 | schedule       | Schedule            | SCHEDULE |                                              |
-| schedule_alias | Schedule Alias      | STRING   | default prompt: "", multiline: False    |
+| schedule_alias | Schedule Alias      | STRING   | default: prompt: "", multiline: False    |
 | keyframe_list  | Keyframe List       | STRING   | multiline: True, default: keyframe list|
 | prepend_text   | Prepend Text        | STRING   | multiline: True, default: prepend text |
 | append_text    | Append Text         | STRING   | multiline: True, default: append text  |
