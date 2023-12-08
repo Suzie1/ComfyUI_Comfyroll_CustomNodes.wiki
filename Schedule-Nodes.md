@@ -19,6 +19,7 @@
 | schedule_type3     | Schedule type 3                                |       | schedule_types                                     |
 | schedule_alias3    | Schedule alias 3                               | STRING | multiline: False, default: ""                |
 | schedule_format    | Schedule format                                | COMBO  | ["CR", "Deforum"]                                  |
+| schedule           | Schedule                                       |        |                                              |
 
 ***
 ### CR Combine Schedules
