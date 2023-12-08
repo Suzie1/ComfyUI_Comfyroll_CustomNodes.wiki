@@ -29,9 +29,22 @@
 | model_strength_3  | Model Strength 3    | FLOAT         | default: 1.0, min: -10.0, max: 10.0, step: 0.01 |
 | clip_strength_3   | Clip Strength 3     | FLOAT         | default: 1.0, min: -10.0, max: 10.0, step: 0.01 |
 | lora_list         | LoRa List           | lora_LIST     |           |
-
 ***
 ### CR Text List
+| parameter | description | type   | arguments                              |
+| :-------- | :---------- | :----- | :------------------------------------- |
+| text_1    | Text 1      | STRING | multiline: False, default: ""    |
+| alias1    | Alias 1     | STRING | multiline: False, default: ""    |
+| text_2    | Text 2      | STRING | multiline: False, default: ""    |
+| alias2    | Alias 2     | STRING | multiline: False, default: ""    |
+| text_3    | Text 3      | STRING | multiline: False, default: ""    |
+| alias3    | Alias 3     | STRING | multiline: False, default: ""    |
+| text_4    | Text 4      | STRING | multiline: False, default: ""    |
+| alias4    | Alias 4     | STRING | multiline: False, default: ""    |
+| text_5    | Text 5      | STRING | multiline: False, default: ""    |
+| alias5    | Alias 5     | STRING | multiline: False, default: ""    |
+| text_list | Text List   | text_LIST |           |
+
 ***
 ### CR Text List Simple
 ***
