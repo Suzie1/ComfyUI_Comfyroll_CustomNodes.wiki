@@ -10,13 +10,13 @@
 | parameter          | description                                     | type   | arguments                                          |
 | :----------------- | :---------------------------------------------- | :----- | :------------------------------------------------- |
 | schedule_1         | Schedule string 1                              | STRING | multiline: True, default: "schedule"         |
-| schedule_type1     | Schedule type 1                                |       | schedule_types                                     |
+| schedule_type1     | Schedule type 1                                | COMBO  | `Value` `Text` `Prompt` `Prompt Weight` `Model` `LoRA` `ControlNet` `Style` `Upscale` `Camera` `Job`                                     |
 | schedule_alias1    | Schedule alias 1                               | STRING | multiline: False, default: ""                |
 | schedule_2         | Schedule string 2                              | STRING | multiline: True, default: "schedule"         |
-| schedule_type2     | Schedule type 2                                |       | schedule_types                                     |
+| schedule_type2     | Schedule type 2                                | COMBO  | `Value` `Text` `Prompt` `Prompt Weight` `Model` `LoRA` `ControlNet` `Style` `Upscale` `Camera` `Job`                                     |
 | schedule_alias2    | Schedule alias 2                               | STRING | multiline: False, default: ""                |
 | schedule_3         | Schedule string 3                              | STRING | multiline: True, default: "schedule"         |
-| schedule_type3     | Schedule type 3                                |       | schedule_types                                     |
+| schedule_type3     | Schedule type 3                                | COMBO  | `Value` `Text` `Prompt` `Prompt Weight` `Model` `LoRA` `ControlNet` `Style` `Upscale` `Camera` `Job`                                     |
 | schedule_alias3    | Schedule alias 3                               | STRING | multiline: False, default: ""                |
 | schedule_format    | Schedule format                                | COMBO  | `CR` `Deforum`                                  |
 | schedule           | Schedule                                       |        |                                              |
