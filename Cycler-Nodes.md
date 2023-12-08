@@ -68,7 +68,7 @@
 
 Images:
 
-![Cyclers](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/3eda874e-3013-4016-96cf-4ac047c829d0)]
+![Cyclers](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/3eda874e-3013-4016-96cf-4ac047c829d0)
 
 ![Cyclers_05](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/2d80edf0-7374-4765-9333-e7c3391232b1)
 
