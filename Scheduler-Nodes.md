@@ -43,6 +43,15 @@
 | schedule          | Schedule           | SCHEDULE |                                                |
 ***
 ### CR Text Scheduler
+| parameter         | description        | type   | arguments                                          |
+| :---------------- | :----------------- | :----- | :------------------------------------------------- |
+| mode              | Mode               |        | modes                                              |
+| current_frame     | Current Frame      | INT    | default: 0.0, min: 0.0, max: 9999.0, step: 1.0} |
+| schedule_alias    | Schedule Alias     | STRING | default: "", multiline: False                |
+| default_text      | Default Text       | STRING | multiline: False, default: "default text"    |
+| schedule_format   | Schedule Format    |        | `CR` `Deforum`                                  |
+| schedule          | Schedule           | SCHEDULE |                                               |
+
 ***
 ### CR Load Scheduled Models
 ***
