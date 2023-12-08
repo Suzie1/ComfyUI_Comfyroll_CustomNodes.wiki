@@ -45,6 +45,11 @@
 | file_extension     | File extension      | COMBO  | `txt` `csv`                                    |
 ***
 ### CR Schedule Input Switch
+| parameter  | description          | type    | arguments                                    |
+| :--------- | :------------------- | :------ | :------------------------------------------- |
+| Input      | Integer Input        | INT     | default: 1, min: 1, max: 2}           |
+| schedule1  | Schedule 1           | SCHEDULE|                                             |
+| schedule2  | Schedule 2           | SCHEDULE|                                             |
 
 Images:
 
