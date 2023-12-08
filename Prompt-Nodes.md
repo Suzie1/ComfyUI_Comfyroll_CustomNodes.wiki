@@ -53,6 +53,10 @@
 | keyframe_format      | Keyframe Format           | COMBO               | `Deforum`                                           |
 ***
 ### CR Keyframe List
+| parameter         | description         | type  | arguments                        |
+| :---------------- | :------------------ | :---- | :------------------------------- |
+| keyframe_list     | Keyframe List       | STRING| multiline: True, default: "keyframes"  |
+| keyframe_format   | Keyframe Format     | COMBO | `Deforum` `CR`                |
 ***
 ### CR Encode Scheduled Prompts
 ***
