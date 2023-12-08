@@ -1,4 +1,13 @@
 ### CR Cycle Models
+| parameter        | description        | type      | arguments                                          |
+| :--------------- | :----------------- | :-------- | :------------------------------------------------- |
+| mode             | Mode               | COMBO     | `Off` `Sequential`                                 |
+| model            | Model              | MODEL     |                                                    |
+| clip             | Clip               | CLIP      |                                                    |
+| model_list       | Model List         | MODEL_LIST|                                                    |
+| frame_interval   | Frame Interval     | INT       | default: 30, min: 0, max: 999, step: 1   |
+| loops            | Loops              | INT       | default: 1, min: 1, max: 1000               |
+| current_frame    | Current Frame      | INT       | default: 0.0, min: 0.0, max: 9999.0, step: 1.0 |
 ***
 ### CR Cycle LoRAs
 ***
