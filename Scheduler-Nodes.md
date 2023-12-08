@@ -66,6 +66,21 @@
 
 ***
 ### CR Load Scheduled LoRAs
+| parameter         | description        | type      | arguments                                          |
+| :---------------- | :----------------- | :-------- | :------------------------------------------------- |
+| mode              | Mode               |           | modes                                              |
+| model             | Model              | MODEL     |                                                    |
+| clip              | Clip               | CLIP      |                                                    |
+| current_frame     | Current Frame      | INT       | default: 0.0, min: 0.0, max: 9999.0, step: 1.0 |
+| schedule_alias    | Schedule Alias     | STRING    | default: "", multiline: False                |
+| default_lora      | Default LoRa       |           | folder_paths.get_filename_list("loras")           |
+| strength_model    | Strength Model     | FLOAT     | default: 1.0, min: -10.0, max: 10.0, step: 0.01 |
+| strength_clip     | Strength Clip      | FLOAT     | default: 1.0, min: -10.0, max: 10.0, step: 0.01 |
+| schedule_format   | Schedule Format    |           | `CR` `Deforum`                                  |
+| lora_list         | LoRa List          | LORA_LIST |                                                    |
+| schedule          | Schedule           | SCHEDULE  |                                                    |
+
+
 
 Images:
 
