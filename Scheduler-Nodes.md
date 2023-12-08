@@ -35,7 +35,7 @@
 ### CR Value Scheduler
 | parameter         | description        | type   | arguments                                          |
 | :---------------- | :----------------- | :----- | :------------------------------------------------- |
-| mode              | Mode               |        | modes                                              |
+| mode              | Mode               | COMBO  | `Default Value` `Schedule` |
 | current_frame     | Current Frame      | INT    | default: 0.0, min: 0.0, max: 9999.0, step: 1.0 |
 | schedule_alias    | Schedule Alias     | STRING | default: "", multiline: False                |
 | default_value     | Default Value      | FLOAT  | default: 1.0, min: -9999.0, max: 9999.0, step: 0.01 |
@@ -45,7 +45,7 @@
 ### CR Text Scheduler
 | parameter         | description        | type   | arguments                                          |
 | :---------------- | :----------------- | :----- | :------------------------------------------------- |
-| mode              | Mode               |        | modes                                              |
+| mode              | Mode               | COMBO  | `Default Text` `Schedule`                         |
 | current_frame     | Current Frame      | INT    | default: 0.0, min: 0.0, max: 9999.0, step: 1.0} |
 | schedule_alias    | Schedule Alias     | STRING | default: "", multiline: False                |
 | default_text      | Default Text       | STRING | multiline: False, default: "default text"    |
