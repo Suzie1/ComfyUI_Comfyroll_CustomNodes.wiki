@@ -71,3 +71,11 @@
 | image_list | Image List   | image_LIST |                                             |
 ***
 ### CR Image List Simple
+| parameter           | description        | type              | arguments                                      |
+| :------------------- | :----------------- | :---------------- | :--------------------------------------------- |
+| image_1             | Image 1            | IMAGE             |                                                |
+| image_2             | Image 2            | IMAGE             |                                                |
+| image_3             | Image 3            | IMAGE             |                                                |
+| image_4             | Image 4            | IMAGE             |                                                |
+| image_5             | Image 5            | IMAGE             |                                                |
+| image_list_simple   | Image List Simple  | IMAGE_LIST_SIMPLE |                                                |
