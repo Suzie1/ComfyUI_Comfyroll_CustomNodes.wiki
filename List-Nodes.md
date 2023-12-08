@@ -12,9 +12,24 @@
 | ckpt_name5  | Checkpoint Name 5  | COMBO             | `None` List of Models                             |
 | alias5      | Alias 5            | STRING            | multiline: False, default: ""               |
 | model_list  | Model List         | MODEL_LIST        |           |
-
 ***
 ### CR LoRA List
+| parameter         | description         | type          | arguments                                            |
+| :---------------- | :------------------ | :------------ | :--------------------------------------------------- |
+| lora_name1        | LoRa Name 1         | COMBO         | `None` List of LoRAs                                  |
+| alias1            | Alias 1             | STRING        | multiline: False, default: ""                   |
+| model_strength_1  | Model Strength 1    | FLOAT         | default: 1.0, min: -10.0, max: 10.0, step: 0.01 |
+| clip_strength_1   | Clip Strength 1     | FLOAT         | default: 1.0, min: -10.0, max: 10.0, step: 0.01 |
+| lora_name2        | LoRa Name 2         | COMBO         | `None` List of LoRAs                                  |
+| alias2            | Alias 2             | STRING        | multiline: False, default: ""                   |
+| model_strength_2  | Model Strength 2    | FLOAT         | default: 1.0, min: -10.0, max: 10.0, step: 0.01 |
+| clip_strength_2   | Clip Strength 2     | FLOAT         | default: 1.0, min: -10.0, max: 10.0, step: 0.01 |
+| lora_name3        | LoRa Name 3         | COMBO         | `None` List of LoRAs                                  |
+| alias3            | Alias 3             | STRING        | multiline: False, default: ""                   |
+| model_strength_3  | Model Strength 3    | FLOAT         | default: 1.0, min: -10.0, max: 10.0, step: 0.01 |
+| clip_strength_3   | Clip Strength 3     | FLOAT         | default: 1.0, min: -10.0, max: 10.0, step: 0.01 |
+| lora_list         | LoRa List           | lora_LIST     |           |
+
 ***
 ### CR Text List
 ***
