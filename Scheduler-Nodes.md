@@ -27,6 +27,10 @@
 | current_frame  | Current Frame         | INT    | default: 0.0, min: 0.0, max: 9999.0, step: 1.0} |
 ***
 ### CR Simple Text Scheduler
+| parameter      | description           | type   | arguments                                          |
+| :------------- | :-------------------- | :----- | :------------------------------------------------- |
+| schedule       | Schedule              | STRING | multiline: True, default: "frame_number, text" |
+| current_frame  | Current Frame         | INT    | default: 0.0, min: 0.0, max: 9999.0, step: 1.0} |
 ***
 ### CR Value Scheduler
 ***
