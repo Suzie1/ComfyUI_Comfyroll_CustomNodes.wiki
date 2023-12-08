@@ -54,6 +54,16 @@
 
 ***
 ### CR Load Scheduled Models
+| parameter         | description        | type     | arguments                                          |
+| :---------------- | :----------------- | :------- | :------------------------------------------------- |
+| mode              | Mode               |          | modes                                              |
+| current_frame     | Current Frame      | INT      | default: 0.0, min: 0.0, max: 9999.0, step: 1.0} |
+| schedule_alias    | Schedule Alias     | STRING   | default: "", multiline: False                |
+| default_model     | Default Model      |          | folder_paths.get_filename_list("checkpoints")     |
+| schedule_format   | Schedule Format    |          | `CR` `Deforum`                                  |
+| model_list        | Model List         | MODEL_LIST|                                                |
+| schedule          | Schedule           | SCHEDULE  |                                                |
+
 ***
 ### CR Load Scheduled LoRAs
 
