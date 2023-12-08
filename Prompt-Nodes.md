@@ -26,6 +26,10 @@
 | prompt_list    | Prompt List   | PROMPT_LIST  |                |
 ***
 ### CR Prompt List Keyframes
+| parameter         | description       | type         | arguments        |
+| :----------------- | :---------------- | :----------- | :--------------- |
+| prompt_list        | Prompt List       | PROMPT_LIST  |                  |
+| keyframe_format    | Keyframe Format   | COMBO        | `Deforum`        |
 ***
 ### CR Simple Prompt List
 ***
