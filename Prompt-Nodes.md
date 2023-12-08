@@ -32,6 +32,15 @@
 | keyframe_format    | Keyframe Format   | COMBO        | `Deforum`        |
 ***
 ### CR Simple Prompt List
+| parameter | description | type | arguments |
+| :--- | :--- |  :--- |  :--- |
+| prompt_1 | Prompt 1 | STRING | multiline: True, default: "prompt" |
+| prompt_2 | Prompt 2 | STRING | multiline: True, default: "prompt" |
+| prompt_3 | Prompt 3 | STRING | multiline: True, default: "prompt" |
+| prompt_4 | Prompt 4 | STRING | multiline: True, default: "prompt" |
+| prompt_5 | Prompt 5 | STRING | multiline: True, default: "prompt" |
+| simple_prompt_list   | Simple Prompt List   | SIMPLE_PROMPT_LIST |           |
+
 ***
 ### CR Simple Prompt List Keyframes
 ***
