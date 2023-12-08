@@ -1,4 +1,12 @@
 ### CR Gradient Float
+| parameter         | description      | type         | arguments                      |
+| :---------------- | :--------------- | :----------- | :----------------------------- |
+| start_value       | Start Value       | FLOAT        | Default: 1.0, Min: 0.0, Max: 9999.0, Step: 0.01 |
+| end_value         | End Value         | FLOAT        | Default: 1.0, Min: 0.0, Max: 9999.0, Step: 0.01 |
+| start_frame       | Start Frame       | INT          | Default: 0.0, Min: 0.0, Max: 9999.0, Step: 1.0  |
+| frame_duration    | Frame Duration    | INT          | Default: 1.0, Min: 0.0, Max: 9999.0, Step: 1.0  |
+| current_frame     | Current Frame     | INT          | Default: 0.0, Min: 0.0, Max: 9999.0, Step: 1.0  |
+| gradient_profile  | Gradient Profile  | gradient_profiles |                          |
 ***
 ### CR Gradient Integer
 ***
