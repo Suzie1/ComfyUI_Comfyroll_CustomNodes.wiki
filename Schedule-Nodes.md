@@ -18,7 +18,7 @@
 | schedule_3         | Schedule string 3                              | STRING | multiline: True, default: schedule         |
 | schedule_type3     | Schedule type 3                                |       | schedule_types                                     |
 | schedule_alias3    | Schedule alias 3                               | STRING | multiline: False, default: ""                |
-| schedule_format    | Schedule format                                | COMBO  | ["CR", "Deforum"]                                  |
+| schedule_format    | Schedule format                                | COMBO  | `CR` `Deforum`                                  |
 | schedule           | Schedule                                       |        |                                              |
 ***
 ### CR Combine Schedules
@@ -34,7 +34,7 @@
 | :----------------- | :---------------------------------------------- | :------- | :------------------------------------------------- |
 | output_file_path   | Output file path                                | STRING   | multiline: False, default: ""                 |
 | file_name          | File name                                       | STRING   | multiline: False, default: ""                 |
-| file_extension     | File extension                                  | COMBO    | ["txt", "csv"]                                    |
+| file_extension     | File extension                                  | COMBO    | `txt` `csv`                                    |
 | schedule           | Schedule                                        | SCHEDULE |                                                    |
 
 ***
