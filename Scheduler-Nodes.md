@@ -4,8 +4,8 @@
 | mode               | Mode                          |        | modes                                              |
 | current_frame      | Current Frame                 | INT    | default: 0.0, min: 0.0, max: 9999.0, step: 1.0 |
 | default_prompt     | Default Prompt                | STRING | multiline: False, default: default prompt  |
-| schedule_format    | Schedule Format               |        | `CR` `Deforum`                                  |
-| interpolate_prompt | Interpolate Prompt            |        | `Yes` `No`                                      |
+| schedule_format    | Schedule Format               | COMBO  | `CR` `Deforum`                                  |
+| interpolate_prompt | Interpolate Prompt            | COMBO  | `Yes` `No`                                      |
 | schedule       | Schedule            | SCHEDULE |                                              |
 | schedule_alias | Schedule Alias      | STRING   | default prompt: "", multiline: False    |
 | keyframe_list  | Keyframe List       | STRING   | multiline: True, default: keyframe list|
