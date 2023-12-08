@@ -56,5 +56,18 @@
 | text_list_simple  | Text List Simple | TEXT_LIST_SIMPLE   |                                                |
 ***
 ### CR Image List
+| parameter  | description  | type       | arguments                                   |
+| :--------- | :----------- | :--------- | :------------------------------------------ |
+| image_1    | Image 1      | IMAGE      |                                             |
+| alias1     | Alias 1      | STRING     | multiline: False, default: ""          |
+| image_2    | Image 2      | IMAGE      |                                             |
+| alias2     | Alias 2      | STRING     | multiline: False, default: ""          |
+| image_3    | Image 3      | IMAGE      |                                             |
+| alias3     | Alias 3      | STRING     | multiline: False, default: ""          |
+| image_4    | Image 4      | IMAGE      |                                             |
+| alias4     | Alias 4      | STRING     | multiline: False, default: ""          |
+| image_5    | Image 5      | IMAGE      |                                             |
+| alias5     | Alias 5      | STRING     | multiline: False, default: ""          |
+| image_list | Image List   | image_LIST |                                             |
 ***
 ### CR Image List Simple
