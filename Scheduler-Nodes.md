@@ -59,7 +59,7 @@
 | mode              | Mode               | COMBO    | `Load default Model` `Schedule`                   |
 | current_frame     | Current Frame      | INT      | default: 0.0, min: 0.0, max: 9999.0, step: 1.0} |
 | schedule_alias    | Schedule Alias     | STRING   | default: "", multiline: False                |
-| default_model     | Default Model      |          | folder_paths.get_filename_list("checkpoints")     |
+| default_model     | Default Model      | COMBO    | List of Models                               |
 | schedule_format   | Schedule Format    | COMBO    | `CR` `Deforum`                                  |
 | model_list        | Model List         | MODEL_LIST|                                                |
 | schedule          | Schedule           | SCHEDULE  |                                                |
@@ -73,7 +73,7 @@
 | clip              | Clip               | CLIP      |                                                    |
 | current_frame     | Current Frame      | INT       | default: 0.0, min: 0.0, max: 9999.0, step: 1.0 |
 | schedule_alias    | Schedule Alias     | STRING    | default: "", multiline: False                |
-| default_lora      | Default LoRa       |           | folder_paths.get_filename_list("loras")           |
+| default_lora      | Default LoRa       | COMBO     | List of LoRAs                                |
 | strength_model    | Strength Model     | FLOAT     | default: 1.0, min: -10.0, max: 10.0, step: 0.01 |
 | strength_clip     | Strength Clip      | FLOAT     | default: 1.0, min: -10.0, max: 10.0, step: 0.01 |
 | schedule_format   | Schedule Format    | COMBO     | `CR` `Deforum`                                  |
