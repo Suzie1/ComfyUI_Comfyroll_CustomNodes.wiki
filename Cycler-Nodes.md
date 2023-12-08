@@ -23,7 +23,7 @@
 ### CR Cycle Text
 | parameter        | description        | type      | arguments                                          |
 | :--------------- | :----------------- | :-------- | :------------------------------------------------- |
-| mode             | Mode               | COMBO     | `Sequential                                        |
+| mode             | Mode               | COMBO     | `Sequential`                                        |
 | text_list        | Text List          | TEXT_LIST |                                                    |
 | frame_interval   | Frame Interval     | INT       | default: 30, min: 0, max: 999, step: 1   |
 | loops            | Loops              | INT       | default: 1, min: 1, max: 1000               |
