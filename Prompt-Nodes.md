@@ -67,6 +67,10 @@
 | weight         | Weight            | FLOAT | default: 0.0, min: -9999.0, max: 9999.0, step: 0.01 |
 ***
 ### CR Load Prompt Style
+| parameter  | description | type       | arguments                  |
+| :--------- | :---------- | :--------- | :------------------------- |
+| style      | Style       | styles     |                           |
+| file_type  | File Type   | file_types |                           |
 
 Images:
 
