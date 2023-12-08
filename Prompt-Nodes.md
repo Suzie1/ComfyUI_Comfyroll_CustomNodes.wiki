@@ -40,9 +40,17 @@
 | prompt_4 | Prompt 4 | STRING | multiline: True, default: "prompt" |
 | prompt_5 | Prompt 5 | STRING | multiline: True, default: "prompt" |
 | simple_prompt_list   | Simple Prompt List   | SIMPLE_PROMPT_LIST |           |
-
 ***
 ### CR Simple Prompt List Keyframes
+| parameter            | description               | type                | arguments                                           |
+| :------------------- | :------------------------ | :------------------ | :-------------------------------------------------- |
+| simple_prompt_list   | Simple Prompt List        | SIMPLE_PROMPT_LIST  |                                                     |
+| keyframe_interval    | Keyframe Interval         | INT                 | default: 30, min: 0, max: 999, step: 1    |
+| loops                | Loops                     | INT                 | default: 1, min: 1, max: 1000               |
+| transition_type      | Transition Type           | COMBO             | `Default`                                      |
+| transition_speed     | Transition Speed          | COMBO             | `Default`                                      |
+| transition_profile   | Transition Profile        | COMBO             | `Default`                                      |
+| keyframe_format      | Keyframe Format           | COMBO               | `Deforum`                                           |
 ***
 ### CR Keyframe List
 ***
