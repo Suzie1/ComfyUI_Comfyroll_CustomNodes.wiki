@@ -14,6 +14,12 @@
 
 ***
 ### CR Simple Prompt Scheduler
+| parameter         | description           | type   | arguments                                          |
+| :---------------- | :-------------------- | :----- | :------------------------------------------------- |
+| keyframe_list     | Keyframe List         | STRING | multiline: True, default: "frame_number, text"|
+| current_frame     | Current Frame         | INT    | default: 0.0, min: 0.0, max: 9999.0, step: 1.0} |
+| keyframe_format   | Keyframe Format       | COMBO  | `CR` `Deforum`                                  |
+
 ***
 ### CR Simple Value Scheduler
 ***
