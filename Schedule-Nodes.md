@@ -30,6 +30,13 @@
 | schedule_4     | Schedule 4      | SCHEDULE |            |
 ***
 ### CR Output Schedule To File
+| parameter          | description                                     | type     | arguments                                          |
+| :----------------- | :---------------------------------------------- | :------- | :------------------------------------------------- |
+| output_file_path   | Output file path                                | STRING   | multiline: False, default: ""                 |
+| file_name          | File name                                       | STRING   | multiline: False, default: ""                 |
+| file_extension     | File extension                                  | COMBO    | ["txt", "csv"]                                    |
+| schedule           | Schedule                                        | SCHEDULE |                                                    |
+
 ***
 ### CR Load Schedule From File
 ***
