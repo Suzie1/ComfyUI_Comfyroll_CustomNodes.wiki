@@ -4,7 +4,7 @@
 | schedule         | Schedule string                                | STRING | multiline: True, default: frame_number, item_alias, attr_value1, attr_value2} |
 | schedule_type    | Schedule type                                   |       | schedule_types                                     |
 | schedule_alias   | Schedule alias                                  | STRING | default: , multiline: False}                 |
-| schedule_format  | Schedule format                                | COMBO  | ["CR", "Deforum"]                                  |
+| schedule_format  | Schedule format                                | COMBO  | `CR`, `Deforum`]                                  |
 ***
 ### CR Central Schedule
 | parameter          | description                                     | type   | arguments                                          |
