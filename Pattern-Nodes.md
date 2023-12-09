@@ -86,3 +86,7 @@ Supports custom colors ✅
 ![image3](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/07ac7d25-cee8-417d-95aa-99c59972552f)
 ![image4](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/dd98161e-6daa-4481-9dc4-ae7a5ac39649)
 
+***
+### CR Binary Pattern
+
+![CR_Binary_Pattern](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/cd3cf4b0-6cb6-49bf-b132-9e568f27892d)
