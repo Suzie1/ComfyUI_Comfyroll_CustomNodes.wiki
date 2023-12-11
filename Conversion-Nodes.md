@@ -1,6 +1,8 @@
 
 ### CR String To Number
 
+This node uses the rounding towards positive infinity method when rounding negative numbers.
+
 ![CR String to Number](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/ecbd5403-9b65-48bb-addf-3f36748c7974)
 
 ***
