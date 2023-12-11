@@ -9,7 +9,13 @@
 ***
 ### CR Image Grid Panel
 
+This node can produce image grids as an output, or as an input to CR Page Layout.
+
+It is also useful for organising multiple preview images in a workflow into a single strip of images.
+
 ![CR Image Grid Panel](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/ccc9a1ad-05dd-42f0-97f7-881dbb4470e6)
+
+![CR Image Grid Panel 2](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/a5f992cd-c0cd-4a08-8685-b6198483aa80)
 
 ***
 ### CR Image Border
