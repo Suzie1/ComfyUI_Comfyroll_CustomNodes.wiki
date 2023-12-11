@@ -10,3 +10,5 @@
 The method used in CR Apply Multi-ControlNet is to chain the conditioning so that the output from the first Controlnet becomes the input to the second.
 
 ![Efficiency_Compability](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/c585bd3f-317b-4cec-b821-6da377348b5a)
+
+![image](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/2c8d5ae0-6a2e-42a7-9e1c-b55cdcf498a1)
