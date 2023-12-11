@@ -13,9 +13,14 @@ This node can produce image grids as an output, or as an input to CR Page Layout
 
 It is also useful for organising multiple preview images in a workflow into a single strip of images.
 
+Here are some example uses:
+
 ![CR Image Grid Panel](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/ccc9a1ad-05dd-42f0-97f7-881dbb4470e6)
 
 ![CR Image Grid Panel 2](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/a5f992cd-c0cd-4a08-8685-b6198483aa80)
+
+![image](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/7d204de8-cd3a-482d-a9b6-bc4564c0a441)
+
 
 ***
 ### CR Image Border
@@ -30,4 +35,17 @@ It is also useful for organising multiple preview images in a workflow into a si
 | Settings | Output | Settings | Output |
 | --- | --- | --- | --- |
 | `font_outline_thickness = 50`<br/>`font_outline_color = red` | <img src="https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/2cf3e44f-b9e3-4980-ac9c-fd65902238b9" width="192">  | `font_outline_thickness = 5`<br/>`font_outline_color = white` | <img src="https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/d74e7d24-a199-4b67-9353-61275d243b48" width="192"> |
+
+***
+### CR Overlay Transparent Image
+
+**Image overlayed at 45 degree angle**
+
+![CR Overlay Transparent Image](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/5ba2ed56-5e88-45ea-97ca-80fcf03a6de3)
+
+**Spinning overlay image using Auto Queue**
+
+To autorun, tick Extra Options, set batch Count to 1, and tick Auto Queue then press Queue Prompt. To stop, untick Auto Queue.
+
+![Spinning Overlay](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/86fcc6e9-bd44-4190-b96c-b5895a63a820)
 
