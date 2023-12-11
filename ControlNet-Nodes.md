@@ -11,4 +11,5 @@ The method used in CR Apply Multi-ControlNet is to chain the conditioning so tha
 
 ![Efficiency_Compability](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/c585bd3f-317b-4cec-b821-6da377348b5a)
 
-![image](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/2c8d5ae0-6a2e-42a7-9e1c-b55cdcf498a1)
+![image](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/2387112a-9558-4858-a426-e38dfdf810cb)
+
