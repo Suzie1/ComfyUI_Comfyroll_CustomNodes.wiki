@@ -1,5 +1,8 @@
 
 ### CR String To Number
+
+![CR String to Number](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/ecbd5403-9b65-48bb-addf-3f36748c7974)
+
 ***
 ### CR String To Combo
 ***
