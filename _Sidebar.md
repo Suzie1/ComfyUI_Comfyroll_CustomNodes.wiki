@@ -29,5 +29,6 @@
 > * [Process Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/Process-Nodes)
 > * [Conversion Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/Conversion-Nodes)
 > * [Index Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/Index-Nodes)
+> * [Random Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/Random-Nodes)
 * [Other Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/Other-Nodes)
 * [Legacy Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/Legacy-Nodes)
