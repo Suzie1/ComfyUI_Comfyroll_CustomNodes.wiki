@@ -108,7 +108,10 @@ Supports custom colors ✅
 ***
 ### CR Binary Pattern
 
+Supports custom colors ✅
+
 ![CR_Binary_Pattern](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/cd3cf4b0-6cb6-49bf-b132-9e568f27892d)
+
 **Examples**
 | Settings | Output | Settings | Output |
 | --- | --- | --- | --- |
