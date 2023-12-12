@@ -1,6 +1,8 @@
 **Summary of Patterns**
 
-![Gradient Nodes 2](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/bc101e3f-eb01-40eb-b738-3d591e4a0c23)
+![Gradient Nodes v3](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/0b27d573-d885-41d8-b6a5-902db60432ea)
+
+https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/Graphics/Pattern/CR_Gradient_Nodes_v1.json
 
 ***
 ### CR Halftone Grid
