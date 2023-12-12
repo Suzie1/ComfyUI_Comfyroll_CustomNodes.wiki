@@ -13,4 +13,12 @@
 ***
 ### CR Aspect Ratio
 
-![CR Aspect Ratio](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/c3ef4cf6-9414-480a-9d69-b80b087cae59)
+The upscale_factor and prescale_factors output FLOAT values.
+The rescale_factor is applied to the empty latent output.
+The upscale_factor does not affect the size of the empty latent output.
+
+![CR Aspect Ratio 2](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/2f987844-ec4e-4374-bcff-a45ca0473099)
+
+Demo workflow:
+
+https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/Aspect%20Ratio/CR_Aspect_Ratio_demo_v01.json
