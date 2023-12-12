@@ -112,9 +112,6 @@ Supports custom colors ✅
 | --- | --- | --- | --- |
 | `binary_pattern = 110011001110010011101110101`<br/>`outline_thickness = 5` | <img src="https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/23382b90-00a5-4d94-a7c0-ab78e269d13d" width="192">  |
 
-![ComfyUI_temp_rppkz_00001_](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/23382b90-00a5-4d94-a7c0-ab78e269d13d)
-
-
 ***
 ### CR Binary Pattern
 
