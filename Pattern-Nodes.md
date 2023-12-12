@@ -105,6 +105,16 @@ Supports custom colors ✅
 
 ![Random Binday](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/bb526409-97e7-4d04-9d1d-b5ba8afa4b9d)
 
+![image](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/9dc21f0e-dba5-4930-bcc9-3ee81f25c1d9)
+
+**Examples**
+| Settings | Output | Settings | Output |
+| --- | --- | --- | --- |
+| `binary_pattern = 110011001110010011101110101`<br/>`outline_thickness = 5` | <img src="https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/23382b90-00a5-4d94-a7c0-ab78e269d13d" width="192">  |
+
+![ComfyUI_temp_rppkz_00001_](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/23382b90-00a5-4d94-a7c0-ab78e269d13d)
+
+
 ***
 ### CR Binary Pattern
 
@@ -115,6 +125,6 @@ Supports custom colors ✅
 **Examples**
 | Settings | Output | Settings | Output |
 | --- | --- | --- | --- |
-| `x`<br/>`x` | <img src="https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/da157219-d0b3-4247-9622-0a84104ba300" width="192">  | `x`<br/>`x` | <img src="https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/d751ef23-37ea-47cb-80e9-0efb97de65ac" width="192"> |
+| `110011001110010011101110101`<br/>`outline_thickness = 5` | <img src="https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/da157219-d0b3-4247-9622-0a84104ba300" width="192">  | `x`<br/>`x` | <img src="https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/d751ef23-37ea-47cb-80e9-0efb97de65ac" width="192"> |
 
 
