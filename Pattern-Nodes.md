@@ -7,7 +7,14 @@ https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/Grap
 ***
 ### CR Halftone Grid
 
-![custom_nodes_image6](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/162915f9-e277-475d-b3c3-1e3b1623864f)
+![image](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/825a7aa0-ab37-4f5f-86eb-6482a94298a4)
+
+**Examples**
+| Settings | Output | Settings | Output |
+| --- | --- | --- | --- |
+| `x`<br/>`x` | <img src="https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/a4f5a481-ff0f-4bb4-bb55-22611619ccea" width="192">  | `x`<br/>`x` | <img src="https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/df7ce59c-a127-47dd-85d2-2548d5d24cee" width="192"> |
+| `x`<br/>`x` | <img src="https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/0e7c7312-9aa8-474e-8d96-78e162897197" width="192">  | `x`<br/>`x` | <img src="https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/52c39760-a433-439e-8d7f-39cb44c20046" width="192"> |
+| `x`<br/>`x` | <img src="https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/73012c4e-d241-4663-a535-e31faea66158" width="192">  | `x`<br/>`x` | <img src="https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/cdded614-e67b-4175-ab16-736e7ed87194" width="192"> |
 
 ***
 ### CR Color Bars
