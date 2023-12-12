@@ -74,6 +74,12 @@ Supports custom colors ✅
 ***
 ### CR Starburst Lines
 
+![image](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/ca0aa447-eab0-4ab0-9440-a8bb4c124281)
+
+![CR_Starburst_Lines](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/7298c081-4cf8-4cbe-8832-c2797a543a1d)
+
+https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/Graphics/Pattern/CR_Starburst_Lines_demo_v01.json
+
 Supports custom colors ✅
 
 ***
