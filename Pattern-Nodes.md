@@ -101,6 +101,8 @@ Supports custom colors ✅
 ***
 ### CR Simple Binary Pattern
 
+![Random Binday](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/bb526409-97e7-4d04-9d1d-b5ba8afa4b9d)
+
 ***
 ### CR Binary Pattern
 
