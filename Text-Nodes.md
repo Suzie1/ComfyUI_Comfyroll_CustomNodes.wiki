@@ -3,6 +3,9 @@
 ![Overlay Text example 2](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/847bdc43-c44b-4891-b149-030a8821864d)
 
 ![Overlay Text example 1](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/d4183a86-7aae-4062-9106-4aafd09c6bf0)
+
+![image](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/db8da5ac-1649-48a0-8ba8-5a6cfbd75541)
+
 ***
 ### CR Draw Text
 ***
