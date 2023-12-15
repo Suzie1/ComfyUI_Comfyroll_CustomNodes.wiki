@@ -21,6 +21,9 @@ https://math.stackexchange.com/questions/3448/rules-for-rounding-positive-and-ne
 | float | input float. | FLOAT | default: 0.0, min: 0.0, max: 1000000.0 |
 ***
 ### CR Float To Integer
+| parameter | description | type | arguments |
+| :--- | :--- |  :--- |  :--- |
+| float | input float. | FLOAT | default: 0.0 |
 ***
 ### CR Integer To String
 *** 
