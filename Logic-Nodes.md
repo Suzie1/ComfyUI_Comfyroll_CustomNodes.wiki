@@ -40,6 +40,11 @@ The node display name and labels on inputs can be edited via the GUI, if you wan
 | conditioning2 | The second conditioning. | CONDITIONING |  |
 ***
 ### CR Clip Input Switch
+| parameter | description | type | arguments |
+| :--- | :--- |  :--- |  :--- |
+| Input | Picking which clip to go with. | INT | default: 1, min: 1, max: 2 |
+| clip1 | The first clip. | CLIP |  |
+| clip2 | The second clip. | CLIP |  |
 ***
 ### CR Model Input Switch
 ***
