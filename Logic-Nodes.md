@@ -84,3 +84,10 @@ The node display name and labels on inputs can be edited via the GUI, if you wan
 | text4 | The fourth text. | STRING |  |
 ***
 ### CR Switch Model and CLIP
+| parameter | description | type | arguments |
+| :--- | :--- |  :--- |  :--- |
+| Input | Picking which model and clip to go with | INT | default: 1, min: 1, max: 2 |
+| model1 | The first model. | MODEL | |
+| clip1 | The first clip. | CLIP | |
+| model2 | The second model. | MODEL | |
+| clip2 | The second clip. | CLIP | |
