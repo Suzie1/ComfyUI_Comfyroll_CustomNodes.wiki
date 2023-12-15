@@ -15,6 +15,9 @@
 | sort_by | The method used for sorting the input items. | COMBO | `Index` `Alphabetic` |
 | current_frame | The current frame to start processing from. | INT | default: 0, min: 0, max: 10000 |
 | skip_start_frames | The number of frames to skip at the beginning of processing. | INT | default: 0, min: 0, max: 10000 |
+| input_path | The path to the input. | STRING | default: '', multiline: False |
+| file_pattern | The file pattern to match input files. | STRING | default: '*.png', multiline: False |
+
 ***
 ### CR Output Flow Frames
 
