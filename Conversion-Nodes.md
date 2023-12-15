@@ -26,6 +26,10 @@ https://math.stackexchange.com/questions/3448/rules-for-rounding-positive-and-ne
 | float | input float. | FLOAT | default: 0.0 |
 ***
 ### CR Integer To String
+| parameter | description | type | arguments |
+| :--- | :--- |  :--- |  :--- |
+| int | input integer. | INT | default: 0, min: 0, max: 0xffffffffffffffff |
+
 *** 
 ### CR Text List To String
 ***
