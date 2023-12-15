@@ -24,6 +24,11 @@ The node display name and labels on inputs can be edited via the GUI, if you wan
 
 ***
 ### CR Latent Input Switch
+| parameter | description | type | arguments |
+| :--- | :--- |  :--- |  :--- |
+| Input | Picking which latent to go with. | INT | default: 1, min: 1, max: 2 |
+| latent1 | The first latent variable. | LATENT |  |
+| latent2 | The second latent variable. | LATENT |  |
 
 ![CR Latent Input Switch](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/eb3dd2d6-366c-4220-b8bf-a6c5e7142fa7)
 
