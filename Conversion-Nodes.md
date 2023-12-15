@@ -36,6 +36,9 @@ https://math.stackexchange.com/questions/3448/rules-for-rounding-positive-and-ne
 | text_list | input string. | STRING | forceInput: True |
 ***
 ### CR Seed to Int
+| parameter | description | type | arguments |
+| :--- | :--- |  :--- |  :--- |
+| seed | input seed. | SEED |  |
 
 ![custom_nodes_image11](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/bd7e3892-f2da-4717-9f1f-c83889686315)
 
