@@ -26,4 +26,9 @@
 | reset_to | Setting the reset index. | INT | default: 1, min: 0, max: 10000 |
 ***
 ### CR Trigger
+| parameter | description | type | arguments |
+| :--- | :--- |  :--- |  :--- |
+| index | The starting index. | INT | default: 0.0, min: 0.0, max: 9999.0, step: 1.0 |
+| trigger_value | The number something will trigger on. | INT | default: 1, min: 0, max: 10000 |
+
 
