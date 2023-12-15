@@ -14,6 +14,14 @@ The node display name and labels on inputs can be edited via the GUI, if you wan
 
 ***
 ### CR Image Input Switch (4 way)
+| parameter | description | type | arguments |
+| :--- | :--- |  :--- |  :--- |
+| Input | Picking which image to go with. | INT | default: 1, min: 1, max: 4 |
+| image1 | The first image. | IMAGE |  |
+| image2 | The second image. | IMAGE |  |
+| image3 | The third image. | IMAGE |  |
+| image4 | The fourth image. | IMAGE |  |
+
 ***
 ### CR Latent Input Switch
 
