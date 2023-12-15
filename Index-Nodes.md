@@ -8,6 +8,10 @@
 | print_to_console | printing to the console | COMBO | `Yes` `No` |
 ***
 ### CR Index Increment
+| parameter | description | type | arguments |
+| :--- | :--- |  :--- |  :--- |
+| index | the index integer. | INT | default: 1, min: -10000, max: 10000 |
+| interval | interval moving the index. | INT | default: 1, min: -10000, max: 10000 |
 ***
 ### CR Index Multiply
 ***
