@@ -1,5 +1,7 @@
 ### CR Random Hex Color
-
+| parameter | description | type | arguments |
+| :--- | :--- |  :--- |  :--- |
+| seed | the seed. | INT | default: 0, min: 0, max: 0xffffffffffffffff |
 ***
 ### CR Random RGB
 
