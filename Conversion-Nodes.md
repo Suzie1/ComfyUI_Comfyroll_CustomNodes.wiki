@@ -29,9 +29,11 @@ https://math.stackexchange.com/questions/3448/rules-for-rounding-positive-and-ne
 | parameter | description | type | arguments |
 | :--- | :--- |  :--- |  :--- |
 | int | input integer. | INT | default: 0, min: 0, max: 0xffffffffffffffff |
-
 *** 
 ### CR Text List To String
+| parameter | description | type | arguments |
+| :--- | :--- |  :--- |  :--- |
+| text_list | input string. | STRING | forceInput: True |
 ***
 ### CR Seed to Int
 
