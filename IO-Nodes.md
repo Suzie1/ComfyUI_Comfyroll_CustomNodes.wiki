@@ -9,6 +9,12 @@
 
 ***
 ### CR Load Flow Frames
+| parameter | description | type | arguments |
+| :--- | :--- |  :--- |  :--- |
+| input_folder | The folder containing input items. | FILE |  |
+| sort_by | The method used for sorting the input items. | COMBO | `Index` `Alphabetic` |
+| current_frame | The current frame to start processing from. | INT | default: 0, min: 0, max: 10000 |
+| skip_start_frames | The number of frames to skip at the beginning of processing. | INT | default: 0, min: 0, max: 10000 |
 ***
 ### CR Output Flow Frames
 
