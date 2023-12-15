@@ -20,3 +20,7 @@
 
 ***
 ### CR Random RGB Gradient
+| parameter | description | type | arguments |
+| :--- | :--- |  :--- |  :--- |
+| seed | the seed value. | INT | default: 0, min: 0, max: 0xffffffffffffffff |
+| rows | number of rows. | INT | default: 5, min: 1, max: 2048 |
