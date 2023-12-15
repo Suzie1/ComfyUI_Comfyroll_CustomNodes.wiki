@@ -14,6 +14,10 @@
 | interval | interval moving the index. | INT | default: 1, min: -10000, max: 10000 |
 ***
 ### CR Index Multiply
+| parameter | description | type | arguments |
+| :--- | :--- |  :--- |  :--- |
+| index | The starting index. | INT | default: 1, min: 0, max: 10000 |
+| factor | Multiplying the index by the factor. | INT | default: 1, min: 0, max: 10000 |
 ***
 ### CR Index Reset
 ***
