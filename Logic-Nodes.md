@@ -75,5 +75,12 @@ The node display name and labels on inputs can be edited via the GUI, if you wan
 | text2 | The second text. | STRING |  |
 ***
 ### CR Text Input Switch (4 way)
+| parameter | description | type | arguments |
+| :--- | :--- |  :--- |  :--- |
+| Input | Picking which text to go with. | INT | default: 1, min: 1, max: 4 |
+| text1 | The first text. | STRING |  |
+| text2 | The second text. | STRING |  |
+| text3 | The third text. | STRING |  |
+| text4 | The fourth text. | STRING |  |
 ***
 ### CR Switch Model and CLIP
