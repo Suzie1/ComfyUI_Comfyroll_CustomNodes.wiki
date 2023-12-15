@@ -20,6 +20,10 @@
 | factor | Multiplying the index by the factor. | INT | default: 1, min: 0, max: 10000 |
 ***
 ### CR Index Reset
+| parameter | description | type | arguments |
+| :--- | :--- |  :--- |  :--- |
+| index | The starting index. | INT | default: 1, min: 0, max: 10000 |
+| reset_to | Setting the reset index. | INT | default: 1, min: 0, max: 10000 |
 ***
 ### CR Trigger
 
