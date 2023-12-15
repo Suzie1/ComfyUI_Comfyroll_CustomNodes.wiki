@@ -61,6 +61,11 @@ The node display name and labels on inputs can be edited via the GUI, if you wan
 | control_net2 | The second ControlNet. | CONTROL_NET |  |
 ***
 ### CR VAE Input Switch
+| parameter | description | type | arguments |
+| :--- | :--- |  :--- |  :--- |
+| Input | Picking which VAE to go with. | INT | default: 1, min: 1, max: 2 |
+| VAE1 | The first VAE. | VAE |  |
+| VAE2 | The second VAE. | VAE |  |
 ***
 ### CR Text Input Switch
 ***
