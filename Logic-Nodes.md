@@ -54,6 +54,11 @@ The node display name and labels on inputs can be edited via the GUI, if you wan
 | model2 | The second model. | MODEL |  |
 ***
 ### CR ControlNet Input Switch
+| parameter | description | type | arguments |
+| :--- | :--- |  :--- |  :--- |
+| Input | Picking which ControlNet to go with. | INT | default: 1, min: 1, max: 2 |
+| control_net1 | The first ControlNet. | CONTROL_NET |  |
+| control_net2 | The second ControlNet. | CONTROL_NET |  |
 ***
 ### CR VAE Input Switch
 ***
