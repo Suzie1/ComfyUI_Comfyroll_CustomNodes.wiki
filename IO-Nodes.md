@@ -20,6 +20,12 @@
 
 ***
 ### CR Output Flow Frames
+| parameter | description | type | arguments |
+| :--- | :--- |  :--- |  :--- |
+| output_folder | The path to the output folder. | Folder |  |
+| current_image | The current image. | IMAGE |  |
+| filename_prefix | The prefix for the output filenames. | STRING | default: "CR" |
+| current_frame | The current frame. | INT | default: 0, min: 0, max: 9999999 |
 
 Images:
 
