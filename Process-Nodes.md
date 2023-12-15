@@ -13,3 +13,8 @@
 | img2img | The input representing image-to-image. | LATENT | |
 ***
 ### CR Hires Fix Process Switch
+| parameter | description | type | arguments |
+| :--- | :--- |  :--- |  :--- |
+| Input | Picking between "latent_upscale" or "image_upscale". | COMBO | ["latent_upscale", "image_upscale"] |
+| latent_upscale | Input representing a latent upscale. | LATENT | |
+| image_upscale | Input representing an image upscale. | LATENT | |
