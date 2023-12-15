@@ -47,6 +47,11 @@ The node display name and labels on inputs can be edited via the GUI, if you wan
 | clip2 | The second clip. | CLIP |  |
 ***
 ### CR Model Input Switch
+| parameter | description | type | arguments |
+| :--- | :--- |  :--- |  :--- |
+| Input | Picking which model to go with. | INT | default: 1, min: 1, max: 2 |
+| model1 | The first model. | MODEL |  |
+| model2 | The second model. | MODEL |  |
 ***
 ### CR ControlNet Input Switch
 ***
