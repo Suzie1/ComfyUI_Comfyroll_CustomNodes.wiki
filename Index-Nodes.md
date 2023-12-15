@@ -2,6 +2,10 @@
 ![index nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/90f5e570-23a4-4cc2-bbe0-0e7c2b3a6f55)
 
 ### CR Index
+| parameter | description | type | arguments |
+| :--- | :--- |  :--- |  :--- |
+| index | the index identifier. | INT | default: 1, min: 0, max: 10000 |
+| print_to_console | printing to the console | COMBO | `Yes` `No` |
 ***
 ### CR Index Increment
 ***
