@@ -26,6 +26,8 @@
 | current_image | The current image. | IMAGE |  |
 | filename_prefix | The prefix for the output filenames. | STRING | default: "CR" |
 | current_frame | The current frame. | INT | default: 0, min: 0, max: 9999999 |
+| interpolated_img | The interpolated image. | IMAGE |  |
+| output_path | The path for the output. | STRING | default: '', multiline: False |
 
 Images:
 
