@@ -13,7 +13,7 @@ https://math.stackexchange.com/questions/3448/rules-for-rounding-positive-and-ne
 ### CR String To Combo
 | parameter | description | type | arguments |
 | :--- | :--- |  :--- |  :--- |
-| text | The input text. | STRING | multiline: False, default: "", forceInput: True |
+| text | input text. | STRING | multiline: False, default: "", forceInput: True |
 ***
 ### CR Float To String
 ***
