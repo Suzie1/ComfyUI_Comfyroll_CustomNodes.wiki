@@ -9,9 +9,11 @@ This node uses the rounding towards positive infinity method when rounding negat
 https://math.stackexchange.com/questions/3448/rules-for-rounding-positive-and-negative-numbers
 
 ![CR String to Number](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/ecbd5403-9b65-48bb-addf-3f36748c7974)
-
 ***
 ### CR String To Combo
+| parameter | description | type | arguments |
+| :--- | :--- |  :--- |  :--- |
+| text | The input text. | STRING | multiline: False, default: "", forceInput: True |
 ***
 ### CR Float To String
 ***
