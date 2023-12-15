@@ -9,6 +9,12 @@
 | seed | the seed. | INT | default: 0, min: 0, max: 0xffffffffffffffff |
 ***
 ### CR Random Multiline Values
+| parameter | description | type | arguments |
+| :--- | :--- |  :--- |  :--- |
+| seed | the seed. | INT | default: 0, min: 0, max: 0xffffffffffffffff |
+| value_type | the type value to use for the seed. | COMBO | `binary` `decimal` `hexadecimal` `alphabetic` alphanumeric` |
+| rows | number of rows. | INT | default: 5, min: 1, max: 2048 |
+| string_length | the length of strings. | INT | default: 5, min: 1, max: 2048 |
 
 ![Random Binday](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/1945eb25-0206-480f-9c6d-b895b2269dc4)
 
