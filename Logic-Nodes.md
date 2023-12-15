@@ -4,6 +4,11 @@
 The node display name and labels on inputs can be edited via the GUI, if you want to customise the switch nodes.
 
 ### CR Image Input Switch
+| parameter | description | type | arguments |
+| :--- | :--- |  :--- |  :--- |
+| Input | Picking which image to go with. | INT | default: 1, min: 1, max: 2 |
+| image1 | The first image. | IMAGE |  |
+| image2 | The second image. | IMAGE |  |
 
 ![CR Image Input Switch](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/35bea82d-4ff6-4ee1-9254-8c3f9a64a4eb)
 
