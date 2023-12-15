@@ -1,5 +1,8 @@
 
 ### CR String To Number
+| parameter | description | type | arguments |
+| :--- | :--- |  :--- |  :--- |
+| text | text input. | STRING | multiline: False, default: "text" |
 
 This node uses the rounding towards positive infinity method when rounding negative numbers.
 
