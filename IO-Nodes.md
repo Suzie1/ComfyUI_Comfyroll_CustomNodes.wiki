@@ -1,7 +1,7 @@
 ### CR Load Animation Frames
 | parameter | description | type | arguments |
 | :--- | :--- |  :--- |  :--- |
-| image_sequence_folder | Represents the folder containing image sequences. | IMAGE |  |
+| image_sequence_folder | Represents the folder containing image sequences. | FOLDER |  |
 | start_index | The starting index for the image sequence. | INT | default: 1, min: 1, max: 10000 |
 | max_frames | The maximum number of frames to consider from the image sequence. | INT | default: 1, min: 1, max: 10000 |
 
@@ -11,7 +11,7 @@
 ### CR Load Flow Frames
 | parameter | description | type | arguments |
 | :--- | :--- |  :--- |  :--- |
-| input_folder | The folder containing input items. | FILE |  |
+| input_folder | The folder containing input items. | FOLDER |  |
 | sort_by | The method used for sorting the input items. | COMBO | `Index` `Alphabetic` |
 | current_frame | The current frame to start processing from. | INT | default: 0, min: 0, max: 10000 |
 | skip_start_frames | The number of frames to skip at the beginning of processing. | INT | default: 0, min: 0, max: 10000 |
@@ -22,7 +22,7 @@
 ### CR Output Flow Frames
 | parameter | description | type | arguments |
 | :--- | :--- |  :--- |  :--- |
-| output_folder | The path to the output folder. | Folder |  |
+| output_folder | The path to the output folder. | FOLDER |  |
 | current_image | The current image. | IMAGE |  |
 | filename_prefix | The prefix for the output filenames. | STRING | default: "CR" |
 | current_frame | The current frame. | INT | default: 0, min: 0, max: 9999999 |
