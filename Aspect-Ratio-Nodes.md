@@ -19,8 +19,11 @@ The upscale_factor does not affect the size of the empty latent output.
 
 ![CR Aspect Ratio 2](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/2f987844-ec4e-4374-bcff-a45ca0473099)
 
-Demo workflow:
+Demo workflow - right-click and 'Save link as' to download
 
 https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/Aspect%20Ratio/CR_Aspect_Ratio_demo_v01.json
+***
+### CR Aspect Ratio
 
-Right-click and 'Save link as' to download
+![image](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/231a425e-43d8-46a0-a2a4-c741f8e57707)
+
