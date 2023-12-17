@@ -4,16 +4,24 @@
 The node display name and labels on inputs can be edited via the GUI, if you want to customise the switch nodes.
 ***
 ### CR Image Input Switch
+
+Both IMAGE inputs are optional.
+
+The node must have at least one valid input.
+
 | parameter | description | type | arguments |
 | :--- | :--- |  :--- |  :--- |
 | Input | Picking which image to go with. | INT | default: 1, min: 1, max: 2 |
 | image1 | The first image. | IMAGE |  |
 | image2 | The second image. | IMAGE |  |
 
-![CR Image Input Switch](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/35bea82d-4ff6-4ee1-9254-8c3f9a64a4eb)
+![CR Image Input Switch 2](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/9f6495a5-25ea-43f1-812b-4d8568b37f31)
 
 ***
 ### CR Image Input Switch (4 way)
+
+This node works in the same way as the node above, but with four image input options.
+
 | parameter | description | type | arguments |
 | :--- | :--- |  :--- |  :--- |
 | Input | Picking which image to go with. | INT | default: 1, min: 1, max: 4 |
