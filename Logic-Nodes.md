@@ -32,6 +32,9 @@ This node works in the same way as the node above, but with four image input opt
 
 ***
 ### CR Latent Input Switch
+
+The node must have at least one valid input.
+
 | parameter | description | type | arguments |
 | :--- | :--- |  :--- |  :--- |
 | Input | Picking which latent to go with. | INT | default: 1, min: 1, max: 2 |
@@ -41,6 +44,9 @@ This node works in the same way as the node above, but with four image input opt
 ![CR Latent Input Switch](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/eb3dd2d6-366c-4220-b8bf-a6c5e7142fa7)
 ***
 ### CR Conditioning Input Switch
+
+The node must have at least one valid input.
+
 | parameter | description | type | arguments |
 | :--- | :--- |  :--- |  :--- |
 | Input | Picking which conditioning to go with. | INT | default: 1, min: 1, max: 2 |
@@ -48,6 +54,9 @@ This node works in the same way as the node above, but with four image input opt
 | conditioning2 | The second conditioning. | CONDITIONING |  |
 ***
 ### CR Clip Input Switch
+
+The node must have at least one valid input.
+
 | parameter | description | type | arguments |
 | :--- | :--- |  :--- |  :--- |
 | Input | Picking which clip to go with. | INT | default: 1, min: 1, max: 2 |
@@ -55,6 +64,9 @@ This node works in the same way as the node above, but with four image input opt
 | clip2 | The second clip. | CLIP |  |
 ***
 ### CR Model Input Switch
+
+The node must have at least one valid input.
+
 | parameter | description | type | arguments |
 | :--- | :--- |  :--- |  :--- |
 | Input | Picking which model to go with. | INT | default: 1, min: 1, max: 2 |
@@ -62,6 +74,9 @@ This node works in the same way as the node above, but with four image input opt
 | model2 | The second model. | MODEL |  |
 ***
 ### CR ControlNet Input Switch
+
+The node must have at least one valid input.
+
 | parameter | description | type | arguments |
 | :--- | :--- |  :--- |  :--- |
 | Input | Picking which ControlNet to go with. | INT | default: 1, min: 1, max: 2 |
@@ -69,6 +84,9 @@ This node works in the same way as the node above, but with four image input opt
 | control_net2 | The second ControlNet. | CONTROL_NET |  |
 ***
 ### CR VAE Input Switch
+
+The node must have at least one valid input.
+
 | parameter | description | type | arguments |
 | :--- | :--- |  :--- |  :--- |
 | Input | Picking which VAE to go with. | INT | default: 1, min: 1, max: 2 |
@@ -76,6 +94,11 @@ This node works in the same way as the node above, but with four image input opt
 | VAE2 | The second VAE. | VAE |  |
 ***
 ### CR Text Input Switch
+
+The node must have at least one valid input.
+
+![image](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/81bdc78a-03d1-4af8-b31b-cea888dfff75)
+
 | parameter | description | type | arguments |
 | :--- | :--- |  :--- |  :--- |
 | Input | Picking which text to go with. | INT | default: 1, min: 1, max: 2 |
@@ -83,6 +106,9 @@ This node works in the same way as the node above, but with four image input opt
 | text2 | The second text. | STRING |  |
 ***
 ### CR Text Input Switch (4 way)
+
+This node works in the same way as the node above, but with four image input options.
+
 | parameter | description | type | arguments |
 | :--- | :--- |  :--- |  :--- |
 | Input | Picking which text to go with. | INT | default: 1, min: 1, max: 4 |
