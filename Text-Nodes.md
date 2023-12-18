@@ -18,6 +18,8 @@
 ***
 ### CR Simple Text Watermark
 
+Linux Tested ✅ Batched Inputs ✅
+
 ![CR Simple Text Watermark](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/05e2450a-8ed2-4e49-912d-becd693eba17)
 
 ***
