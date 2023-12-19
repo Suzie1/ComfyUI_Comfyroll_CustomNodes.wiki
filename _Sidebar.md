@@ -20,7 +20,7 @@
 > * [Schedule Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/Schedule-Nodes)
 > * [Scheduler Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/Scheduler-Nodes)
 > * [Cycler Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/Cycler-Nodes)
-> * [List Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/List-Nodes)
+> * [List Nodes (Legacy)](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/List-Nodes-(Legacy))
 > * [Prompt Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/Prompt-Nodes)
 > * [Interpolation Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/Interpolation-Nodes)
 > * [IO Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/IO-Nodes)
