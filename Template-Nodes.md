@@ -1,6 +1,6 @@
 ### CR Simple Meme Template
 
-Text Autosizing  ✅ Batch Inputs ✅ Custom Colors ✅ 
+Text Autosizing  ✅ Batch Inputs ✅ Custom Colors ✅ Text Outline ✅
 
 * The two text entry boxes are for the top and bottom text.
 * Text can be added either on a color bar or as an overlay.
@@ -34,6 +34,6 @@ Batch Inputs ✅ Custom Colors ✅
 ***
 ### CR Simple Banner
 
-Text Autosizing  ✅ Batch Inputs ✅ Custom Colors ✅ 
+Text Autosizing  ✅ Batch Inputs ✅ Custom Colors ✅ Text Outline ✅
 
 ![image](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/a218ffb1-7f2c-4cb5-b1f8-433174de0dbe)
