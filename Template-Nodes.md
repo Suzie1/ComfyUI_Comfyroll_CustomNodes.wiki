@@ -1,5 +1,7 @@
 ### CR Simple Meme Template
 
+Text Autosizing  ✅ Batch Inputs ✅
+
 * The two text entry boxes are for the top and bottom text.
 * Text can be added either on a color bar or as an overlay.
 * Both top and bottom text are optional.
@@ -17,6 +19,8 @@
 ***
 ### CR Comic Panel Templates
 
+Batch Inputs ✅
+
 * custom_panel_layout permitted values
 * G11 to G99 for grids
 * H11 to H999999999 for horizontal rows
@@ -26,3 +30,10 @@
 ![comic panels](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/bf62aacb-e6f5-462d-8c0f-b71d5549f31e)
 
 ![comic panels 2](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/73fb4884-0915-43e3-9644-86d80ec5a22e)
+
+***
+### CR Simple Banner
+
+Text Autosizing  ✅ Batch Inputs ✅
+
+![image](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/a218ffb1-7f2c-4cb5-b1f8-433174de0dbe)
