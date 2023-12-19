@@ -7,6 +7,7 @@
 > * [Filter Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/Filter-Nodes)
 > * [Layout Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/Layout-Nodes)
 > * [Graphics Utility Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/Graphics-Utility-Nodes)
+* [List Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/List-Nodes)
 * [Model Merge Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/Model-Merge-Nodes)
 * [Upscale Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/Upscale-Nodes)
 * [XY Grid Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/XY-Grid-Nodes)
