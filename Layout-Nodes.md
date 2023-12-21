@@ -28,6 +28,8 @@ Here are some example uses:
 ***
 ### CR Feathered Border
 
+Supports batch processing ✅
+
 ![image](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/deae31e2-d4c7-443d-9dd0-159388fccb64)
 
 ***
