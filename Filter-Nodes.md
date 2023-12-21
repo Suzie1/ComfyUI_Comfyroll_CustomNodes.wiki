@@ -40,12 +40,8 @@ Mask output ✅ Supports batch processing ✅
 
 ![image](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/a15f37af-901e-4432-8987-116b13db470b)
 
-![CR_Vinette_Filter_Demo1_v01](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/083b75e5-40bf-456d-aa43-efa6d2c7c71d)
+![CR_Vinette_Filter_Demo1_v01](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/68f62964-d53e-42be-be9c-42443578118e)
 
 Reversed:
 
-![CR_Vinette_Filter_Demo2_v01](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/e9989507-afde-4d89-9662-356879a5729d)
-
-
-
-
+![CR_Vinette_Filter_Demo2_v01](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/113eda60-4f1b-4bea-baa6-283006879bee)
