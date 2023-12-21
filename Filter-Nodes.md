@@ -38,5 +38,7 @@ Both resolution and antialias_scale affect the output image dimensions.
 
 Mask output ✅ Supports batch processing ✅
 
+![image](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/a15f37af-901e-4432-8987-116b13db470b)
+
 ![image](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/0bfd84d3-8420-4ade-bc58-59bb59d73d91)
 
