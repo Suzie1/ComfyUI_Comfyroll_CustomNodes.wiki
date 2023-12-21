@@ -1,5 +1,7 @@
 ### CR Text List
 
+Example load texting from a multiline list in a single batch
+
 ![image](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/250ef76e-10a9-47cc-9fc2-098fa3a75846)
 
 Example using autorun to load text from a multiline list
