@@ -13,5 +13,16 @@ Example using autorun to load text from a multiline list
 
 ![image](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/e32a50e6-7d0c-4c80-a0c6-ff9528f24cf3)
 
+***
+### CR Load Image List
 
+![CR Load Image List](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/f19bfd75-007e-4dcb-835f-3273da3b0dc7)
 
+![Counter](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/c850d953-2b28-44d1-a19d-f5a1cf45a0a6)
+
+***
+### CR Load Image List Plus
+
+![CR Load Image List demo3](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/3a5ca167-c023-4ad6-b234-6e0c874c10c5)
+
+![CR Load Image List demo4](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/ade0dfa4-544f-4926-8c6c-aeaea7d928a7)
