@@ -12,7 +12,7 @@
 | parameter | description | type | arguments |
 | :--- | :--- |  :--- |  :--- |
 | seed | the seed. | INT | default: 0, min: 0, max: 0xffffffffffffffff |
-| value_type | the type value to use for the seed. | COMBO | `binary` `decimal` `hexadecimal` `alphabetic` alphanumeric` |
+| value_type | the type value to use for the seed. | COMBO | `binary` `decimal` `natural` `hexadecimal` `alphabetic` `alphanumeric` |
 | rows | number of rows. | INT | default: 5, min: 1, max: 2048 |
 | string_length | the length of strings. | INT | default: 5, min: 1, max: 2048 |
 
