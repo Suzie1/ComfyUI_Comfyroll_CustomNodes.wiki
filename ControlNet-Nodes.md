@@ -13,3 +13,8 @@ The method used in CR Apply Multi-ControlNet is to chain the conditioning so tha
 
 ![image](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/2387112a-9558-4858-a426-e38dfdf810cb)
 
+**Multi-ControlNet compatability with Efficiency nodes**
+
+CR LoRA Stack and CR Multi-ControlNet Stack are both compatible with the Efficient Loader node, in Efficiency nodes by LucianoCirino.
+
+CR Apply Multi-ControlNet Stack can accept inputs from the Control Net Stacker node in the Efficiency nodes (see diagram in Node Images below).
