@@ -18,6 +18,8 @@
 
 ![Random Binday](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/1945eb25-0206-480f-9c6d-b895b2269dc4)
 
+![CR Random Multiline Values](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/f94e1daf-a237-4d06-9732-8817ee7e621f)
+
 ***
 ### CR Random RGB Gradient
 | parameter | description | type | arguments |
