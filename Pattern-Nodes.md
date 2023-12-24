@@ -44,6 +44,11 @@ Supports custom colors ✅
 
 ![CR_Style_Bars2](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/7b6968dc-2011-4d12-92c4-5836545e25d1)
 
+**Examples**
+| Settings | Output | Settings | Output |
+| --- | --- | --- | --- |
+| `mode = sin_wave`<br/>`bar_style = gist_grey` | <img src="https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/a4f5a481-ff0f-4bb4-bb55-22611619ccea" width="192">  |  |  |
+
 ***
 ### CR Checker Pattern
 
