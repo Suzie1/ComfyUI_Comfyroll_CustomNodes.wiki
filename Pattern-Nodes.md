@@ -110,4 +110,4 @@ Supports custom colors ✅
 | --- | --- | --- | --- |
 | `x`<br/>`x` | <img src="https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/9c7e2f93-c289-4642-9ad6-257d33bae5e2" width="192">  | `x`<br/>`x` | <img src="https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/3097b6ba-4376-4d3f-9b9e-48eaa6f5106d" width="192"> |
 | `x`<br/>`x` | <img src="https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/9461dbb9-3d69-43e1-a13a-1ae515e5248d" width="192">  | `bbox_factor = 0.69`<br/>`center_x = 128`<br/>`center_y = 128`<br/>`num_triangles = 30`<br/>`rotation = 45` | <img src="https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/096e55db-f61a-4027-be9f-fc4afd3123e7" width="192"> |
-| `x`<br/>`x` | <img src="https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/3a2918e5-0d13-4212-98d0-dd444828ffdb" width="192">  | `x`<br/>`x` | |
+| `num_triangles = 3`<br/>`rotation = 15` | <img src="https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/3a2918e5-0d13-4212-98d0-dd444828ffdb" width="192">  |  | |
