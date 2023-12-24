@@ -134,4 +134,7 @@ Supports custom colors ✅
 | --- | --- | --- | --- |
 | `binary_pattern = 110011001110010011101110101`<br/>`outline_thickness = 5` | <img src="https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/da157219-d0b3-4247-9622-0a84104ba300" width="192">  | `x`<br/>`x` | <img src="https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/d751ef23-37ea-47cb-80e9-0efb97de65ac" width="192"> |
 
+***
+### CR Draw Shape
 
+![ComfyUI_temp_xpsfv_00003_](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/b7749e45-d6c8-4d13-a3ac-7937c0e59785)
