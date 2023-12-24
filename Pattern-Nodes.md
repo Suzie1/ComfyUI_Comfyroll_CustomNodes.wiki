@@ -85,6 +85,8 @@ Supports custom colors ✅
 ***
 ### CR Starburst Lines
 
+Supports custom colors ✅
+
 ![image](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/ca0aa447-eab0-4ab0-9440-a8bb4c124281)
 
 ![CR_Starburst_Lines](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/7298c081-4cf8-4cbe-8832-c2797a543a1d)
@@ -97,8 +99,6 @@ https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/Grap
 | `x`<br/>`x` | <img src="https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/bd3bc846-62e7-4730-86b7-8a2b33248773" width="192">  | `x`<br/>`x` | <img src="https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/68ce057c-0119-4774-86f6-cad2a2a2995b" width="192"> |
 | `x`<br/>`x` | <img src="https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/d21ee7f5-09a8-42e8-b589-763cce37c148" width="192"> |
 
-Supports custom colors ✅
-
 ***
 ### CR Starburst Colors
 
@@ -109,4 +109,8 @@ Supports custom colors ✅
 ![image3](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/07ac7d25-cee8-417d-95aa-99c59972552f)
 ![image4](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/dd98161e-6daa-4481-9dc4-ae7a5ac39649)
 
-
+| Settings | Output | Settings | Output |
+| --- | --- | --- | --- |
+| `x`<br/>`x` | <img src="https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/9c7e2f93-c289-4642-9ad6-257d33bae5e2" width="192">  | `x`<br/>`x` | <img src="https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/3097b6ba-4376-4d3f-9b9e-48eaa6f5106d" width="192"> |
+| `x`<br/>`x` | <img src="https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/9461dbb9-3d69-43e1-a13a-1ae515e5248d" width="192">  | `x`<br/>`x` | <img src="https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/096e55db-f61a-4027-be9f-fc4afd3123e7" width="192"> |
+| `x`<br/>`x` | <img src="https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/3a2918e5-0d13-4212-98d0-dd444828ffdb" width="192">  | `x`<br/>`x` | |
