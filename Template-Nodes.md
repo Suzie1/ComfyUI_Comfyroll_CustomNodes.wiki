@@ -36,4 +36,11 @@ Batch Inputs ✅ Custom Colors ✅
 
 Text Autosizing  ✅ Batch Inputs ✅ Custom Colors ✅ Text Outline ✅
 
+![simple banner](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/10b2b5c2-5fbb-4398-a670-d6ecebbde782)
+
+![ComfyUI_temp_rgztr_00001_](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/19f85cb4-2076-4d94-8c6d-4d4f9d044d23)
+
+![ComfyUI_temp_sjoct_00001_](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/7f38db4a-0b81-41da-99be-2b775a723729)
+
 ![image](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/a218ffb1-7f2c-4cb5-b1f8-433174de0dbe)
+
