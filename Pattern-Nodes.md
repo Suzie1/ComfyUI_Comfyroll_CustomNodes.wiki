@@ -105,9 +105,6 @@ https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/Grap
 Supports custom colors ✅
 
 ![image1](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/9d028b91-322d-4ae7-83c2-efa0bcdd7697)
-![image2](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/3f335cbc-9b7d-4888-bef5-8122e1562b72)
-![image3](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/07ac7d25-cee8-417d-95aa-99c59972552f)
-![image4](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/dd98161e-6daa-4481-9dc4-ae7a5ac39649)
 
 | Settings | Output | Settings | Output |
 | --- | --- | --- | --- |
