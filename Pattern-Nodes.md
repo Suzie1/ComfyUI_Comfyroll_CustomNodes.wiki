@@ -46,6 +46,8 @@ Supports custom colors ✅
 
 ![CR_Style_Bars2](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/7b6968dc-2011-4d12-92c4-5836545e25d1)
 
+![CR Style Bars](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/21d5efa7-f469-45c6-9e31-d3290e634846)
+
 **Examples**
 | Settings | Output | Settings | Output |
 | --- | --- | --- | --- |
