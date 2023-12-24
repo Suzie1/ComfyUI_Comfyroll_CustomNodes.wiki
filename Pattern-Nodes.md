@@ -1,4 +1,4 @@
-**Summary of Patterns**
+### Summary of Patterns
 
 ![Gradient Nodes v3](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/0b27d573-d885-41d8-b6a5-902db60432ea)
 
