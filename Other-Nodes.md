@@ -33,4 +33,9 @@ Allows easy switching between favorite models.
 
 ![image](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/ae38e3c8-65be-4323-a523-fdcef07c0411)
 
+***
+### CR Multiline Text
+
+![CR Multiline Text 2](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/f0066a6e-94d5-4869-9d19-5a679206382b)
+
 
