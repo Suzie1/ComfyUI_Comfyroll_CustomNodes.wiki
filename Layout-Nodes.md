@@ -1,13 +1,13 @@
-### CR Image Panel
+## CR Image Panel
 ***
-### CR Page Layout
+## CR Page Layout
 
 ![CR Page Layout](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/b5e4dba7-49fa-453d-a7f4-05a20645af93)
 
 ![ComfyUI_temp_jeydt_00006_](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/f54697e9-e831-42fe-a231-9e2187e1f6ad)
 
 ***
-### CR Image Grid Panel
+## CR Image Grid Panel
 
 This node can produce image grids as an output, or as an input to CR Page Layout.
 
@@ -24,20 +24,20 @@ Here are some example uses:
 ![ComfyUI_temp_jvdrk_00167_](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/1ab7d31e-9221-446f-8b98-01b7df5b03ef)
 
 ***
-### CR Image Border
+## CR Image Border
 
 ***
-### CR Feathered Border
+## CR Feathered Border
 
 Supports batch processing ✅
 
 ![image](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/deae31e2-d4c7-443d-9dd0-159388fccb64)
 
 ***
-### CR Color Panel
+## CR Color Panel
 
 ***
-### CR Simple Text Panel
+## CR Simple Text Panel
 
 ![CR Simple Text Panel](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/2848623e-701c-4d79-be75-47fbcc0c712e)
 
@@ -47,7 +47,7 @@ Supports batch processing ✅
 | `font_outline_thickness = 50`<br/>`font_outline_color = red` | <img src="https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/2cf3e44f-b9e3-4980-ac9c-fd65902238b9" width="192">  | `font_outline_thickness = 5`<br/>`font_outline_color = white` | <img src="https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/d74e7d24-a199-4b67-9353-61275d243b48" width="192"> |
 
 ***
-### CR Overlay Transparent Image
+## CR Overlay Transparent Image
 
 **Image overlayed at 45 degree angle**
 
