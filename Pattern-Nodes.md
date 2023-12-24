@@ -47,7 +47,7 @@ Supports custom colors ✅
 **Examples**
 | Settings | Output | Settings | Output |
 | --- | --- | --- | --- |
-| `mode = sin_wave`<br/>`bar_style = gist_grey` | <img src="https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/a4f5a481-ff0f-4bb4-bb55-22611619ccea" width="192">  |  |  |
+| `mode = sin_wave`<br/>`bar_style = gist_grey` | <img src="https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/1981520a-afa1-41f0-8c52-b4c199eb3261" width="192">  |  |  |
 
 ***
 ### CR Checker Pattern
