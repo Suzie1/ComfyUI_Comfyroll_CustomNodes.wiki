@@ -2,6 +2,8 @@
 
 ![Gradient Nodes v3](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/0b27d573-d885-41d8-b6a5-902db60432ea)
 
+**Demo**
+
 https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/Graphics/Pattern/CR_Gradient_Nodes_v1.json
 
 ***
@@ -47,7 +49,7 @@ Supports custom colors ✅
 **Examples**
 | Settings | Output | Settings | Output |
 | --- | --- | --- | --- |
-| `mode = sin_wave`<br/>`bar_style = gist_grey` | <img src="https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/1981520a-afa1-41f0-8c52-b4c199eb3261" width="192">  |  |  |
+| `mode = sin_wave`<br/>`bar_style = gist_gray` | <img src="https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/1981520a-afa1-41f0-8c52-b4c199eb3261" width="192">  |  |  |
 
 ***
 ### CR Checker Pattern
@@ -96,13 +98,15 @@ Supports custom colors ✅
 
 ![CR_Starburst_Lines](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/7298c081-4cf8-4cbe-8832-c2797a543a1d)
 
-https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/Graphics/Pattern/CR_Starburst_Lines_demo_v01.json
-
 **Examples**
 | Settings | Output | Settings | Output |
 | --- | --- | --- | --- |
 | `x`<br/>`x` | <img src="https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/bd3bc846-62e7-4730-86b7-8a2b33248773" width="192">  | `x`<br/>`x` | <img src="https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/68ce057c-0119-4774-86f6-cad2a2a2995b" width="192"> |
 | `x`<br/>`x` | <img src="https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/d21ee7f5-09a8-42e8-b589-763cce37c148" width="192"> |
+
+**Demo**
+
+https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/Graphics/Pattern/CR_Starburst_Lines_demo_v01.json
 
 ***
 ### CR Starburst Colors
