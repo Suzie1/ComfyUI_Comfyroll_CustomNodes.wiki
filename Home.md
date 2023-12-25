@@ -1,6 +1,6 @@
-# 🧩 Comfyroll Custom Nodes
+# 🧩 Comfyroll Studio
 
-Welcome to the  Comfyroll Custom Nodes Wiki!
+Welcome to the  Comfyroll Studio custom nodes wiki!
 
 This wiki is organised with a similar structure to the categories used in ComfyUI.
 
