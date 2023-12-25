@@ -43,8 +43,9 @@ Currently in development
 
 ![image](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/d638a441-465a-490d-96f8-b51006b687d5)
 
+![Random](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/737d5d5a-b522-4fb6-bc95-02f444e4a95a)
+
 **Examples**
 | Settings | Output | Settings | Output |
 | --- | --- | --- | --- |
 | `rows = 2`<br/>`columns = 2` | <img src="https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/aa8793ee-d560-49f4-99ec-a7cee71743f1" width="192">  | `rows = 5`<br/>`columns = 5` | <img src="https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/ea21170b-a510-41e8-80dc-dd216dec0f8f" width="192">  |
-![Random](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/737d5d5a-b522-4fb6-bc95-02f444e4a95a)
