@@ -7,6 +7,12 @@
 | CR Checker Pattern | CR Polygons | CR Color Gradient |
 | CR Radial Gradiant | CR Starburst Lines | CR Starburst Colors |
 
+🟣 [Shape Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/Shape-Nodes)
+
+| | | |
+| --- | --- | --- |
+| CR Draw Shape | CR Draw Pie | CR Random Shape Pattern |
+
 🔤 [Text Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/Text-Nodes)
 
 | | | | |
