@@ -2,7 +2,7 @@
 
 * [Graphics Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/Graphics-Nodes)
 > * [Pattern Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/Pattern-Nodes)
-> * [Pattern Nodes 2](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/Pattern-Nodes-2)
+> * [Shape Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/Shape-Nodes)
 > * [Text Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/Text-Nodes)
 > * [Template Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/Template-Nodes)
 > * [Filter Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/Filter-Nodes)
