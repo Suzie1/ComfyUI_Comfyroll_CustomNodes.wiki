@@ -9,7 +9,6 @@
 | --- | --- | --- | --- |
 | `binary_pattern = 10101` | <img src="https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/23382b90-00a5-4d94-a7c0-ab78e269d13d" width="192">  | `binary_pattern =`<br/>`101`<br/>`010`<br/>`101` | <img src="https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/e8f242e4-9ab3-4517-a887-2e4de03dc5eb" width="192">  |
 
-
 ***
 ### CR Binary Pattern
 
@@ -26,6 +25,11 @@ Supports custom colors ✅
 ### CR Draw Shape
 
 ![ComfyUI_temp_xpsfv_00003_](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/b7749e45-d6c8-4d13-a3ac-7937c0e59785)
+
+**Examples**
+| Settings | Output | Settings | Output |
+| --- | --- | --- | --- |
+| `shape = daigonal regions` | <img src="https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/b765867a-750b-4f21-a008-a8236637b6b2" width="192">  | `x`<br/>`x` |   |
 
 ***
 ### CR Draw Pie
