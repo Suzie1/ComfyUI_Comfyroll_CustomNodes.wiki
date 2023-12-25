@@ -7,6 +7,10 @@
 | CR Checker Pattern | CR Polygons | CR Color Gradient |
 | CR Radial Gradiant | CR Starburst Lines | CR Starburst Colors |
 
+| | |
+| --- | --- |
+| CR Binary Pattern | CR Simple Binary Pattern | 
+
 🟣 [Shape Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/Shape-Nodes)
 
 | | | |
