@@ -28,6 +28,11 @@ Supports custom colors ✅
 ![ComfyUI_temp_xpsfv_00003_](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/b7749e45-d6c8-4d13-a3ac-7937c0e59785)
 
 ***
+### CR Draw Pie
+
+Currently in development
+
+***
 ### CR Random Shape Pattern
 
 Currently in development
