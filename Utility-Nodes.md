@@ -27,3 +27,11 @@
 | --- | --- | --- | --- | --- |
 | CR Index | CR Index Increment | CR Index Multiply | CR Index Reset | CR Trigger |
 
+🎲 [Random Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/Random-Nodes)
+
+| | | | |
+| --- | --- | --- | --- |
+| CR Random RGB | CR Random Hex | CR Random Multiline Values| CR Random RGB Gradient|
+
+
+
