@@ -29,3 +29,12 @@ Example using autorun to load text from a multiline list
 
 ![CR_01450_](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/6899d467-fca4-43e3-8a28-aa89208d093e)
 
+***
+### CR Float Range List
+
+![CR Float Range List](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/55b89ddc-6f78-48ba-adff-0d3bd409f65e)
+
+***
+### CR Integer Range List
+
+![CR Integer Range List](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/09ea1d50-a651-4c78-92d5-d97456e79f76)
