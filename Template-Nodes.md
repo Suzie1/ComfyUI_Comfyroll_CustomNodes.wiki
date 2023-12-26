@@ -51,6 +51,8 @@ Batch Inputs ✅
 
 This node writes rescaled images to the UI, and does not save any images to disk.
 
+Right click to copy the node as a PNG file, and then paste from the clipboard (e.g. to Discord or Github), or to save the image as a jfif file.
+
 ![CR Thumbnail Preview 2](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/505fd7b9-f85d-406d-a838-bc336e579bc3)
 
 
