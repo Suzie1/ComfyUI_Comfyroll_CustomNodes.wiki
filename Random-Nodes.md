@@ -35,7 +35,7 @@ This node is designed to work with Image Generate Gradient from WAS nodes.
 | seed | the seed value. | INT | default: 0, min: 0, max: 0xffffffffffffffff |
 | rows | number of rows. | INT | default: 5, min: 1, max: 2048 |
 
-![CR Random RGB Gradient](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/0adb60ae-10af-4e03-b8af-f1ace3219a3b)
+![RandomRGBGradient](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/499e6e3b-fa1d-4b5c-bf64-af87714380b6)
 
 ***
 ### CR Random Panel Codes
