@@ -59,3 +59,14 @@ To autorun, tick Extra Options, set batch Count to 1, and tick Auto Queue then p
 
 ![Spinning Overlay](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/86fcc6e9-bd44-4190-b96c-b5895a63a820)
 
+        Args:
+            back_image (torch.Tensor): Background image tensor.
+            overlay_image (torch.Tensor): Overlay image tensor.
+            transparency (float): Transparency level for the overlay image (0.0 to 1.0).
+            offset_x (int): X-coordinate relative to the center of the back image.
+            offset_y (int): Y-coordinate relative to the center of the back image.
+            rotation_angle (float): Rotation angle in degrees.
+            scale_factor (float): Scaling factor for the overlay image.
+
+        Returns:
+            torch.Tensor: Resulting image tensor.
