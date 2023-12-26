@@ -31,3 +31,10 @@
 | :--- | :--- |  :--- |  :--- |
 | seed | the seed value. | INT | default: 0, min: 0, max: 0xffffffffffffffff |
 | rows | number of rows. | INT | default: 5, min: 1, max: 2048 |
+
+***
+### CR Random Panel Codes
+
+For generating random panel codes to be used in the custom_panel_layout parameter on CR Comic Panel Templates.
+
+![image](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/47a0a662-632f-4ff0-9fc5-2e4fe50e7038)
