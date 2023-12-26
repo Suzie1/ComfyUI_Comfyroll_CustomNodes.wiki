@@ -31,6 +31,8 @@ Supports custom colors ✅
 | --- | --- | --- | --- |
 | `shape = daigonal regions` | <img src="https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/b765867a-750b-4f21-a008-a8236637b6b2" width="192">  | `x`<br/>`x` |   |
 
+![image](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/ada6e292-3e06-4b1f-a5b5-981c10ec1491)
+
 ***
 ### CR Draw Pie
 
