@@ -37,4 +37,5 @@
 
 For generating random panel codes to be used in the custom_panel_layout parameter on CR Comic Panel Templates.
 
-![image](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/47a0a662-632f-4ff0-9fc5-2e4fe50e7038)
+![RandomPanel3](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/a1bf5668-30cd-42aa-bfde-6fe684e1cc45)
+
