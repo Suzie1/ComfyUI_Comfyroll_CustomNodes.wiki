@@ -27,10 +27,15 @@
 
 ***
 ### CR Random RGB Gradient
+
+This node is designed to work with Image Generate Gradient from WAS nodes.
+
 | parameter | description | type | arguments |
 | :--- | :--- |  :--- |  :--- |
 | seed | the seed value. | INT | default: 0, min: 0, max: 0xffffffffffffffff |
 | rows | number of rows. | INT | default: 5, min: 1, max: 2048 |
+
+![CR Random RGB Gradient](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/0adb60ae-10af-4e03-b8af-f1ace3219a3b)
 
 ***
 ### CR Random Panel Codes
