@@ -44,3 +44,13 @@ Text Autosizing  ✅ Batch Inputs ✅ Custom Colors ✅ Text Outline ✅
 
 ![image](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/a218ffb1-7f2c-4cb5-b1f8-433174de0dbe)
 
+***
+### CR Thumbnail Preview
+
+Batch Inputs ✅
+
+This node writes rescaled images to the UI, and does not save any images to disk.
+
+![CR Thumbnail Preview 2](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/505fd7b9-f85d-406d-a838-bc336e579bc3)
+
+
