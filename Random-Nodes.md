@@ -2,6 +2,9 @@
 | parameter | description | type | arguments |
 | :--- | :--- |  :--- |  :--- |
 | seed | the seed. | INT | default: 0, min: 0, max: 0xffffffffffffffff |
+
+![random hex color](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/a5bb684e-c6fc-4ae2-84f8-984eee2ef03c)
+
 ***
 ### CR Random RGB
 | parameter | description | type | arguments |
