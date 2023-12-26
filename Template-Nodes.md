@@ -58,3 +58,5 @@ Right click to copy the node as a PNG file, and then paste from the clipboard (e
 ![CR Thumbnail Preview 2](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/505fd7b9-f85d-406d-a838-bc336e579bc3)
 
 ![image](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/7511a996-6a88-4325-9984-5f267b74ba39)
+
+![image](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/c7ceeb12-d678-4e67-8baa-e6449fd1b438)
