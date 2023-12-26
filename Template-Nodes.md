@@ -16,6 +16,9 @@ Text Autosizing  ✅ Batch Inputs ✅ Custom Colors ✅ Text Outline ✅
 
 ![batch](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/773ab398-23f6-4f72-8f63-143b4a01b627)
 
+![image](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/7511a996-6a88-4325-9984-5f267b74ba39)
+
+
 ***
 ### CR Comic Panel Templates
 
