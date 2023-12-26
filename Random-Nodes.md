@@ -20,6 +20,8 @@
 
 ![CR Random Multiline Values](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/f94e1daf-a237-4d06-9732-8817ee7e621f)
 
+![image](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/9636a672-1a85-4798-897f-279d4ea0fbb5)
+
 ***
 ### CR Random RGB Gradient
 | parameter | description | type | arguments |
