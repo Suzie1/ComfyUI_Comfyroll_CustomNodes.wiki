@@ -16,7 +16,6 @@ Text Autosizing  ✅ Batch Inputs ✅ Custom Colors ✅ Text Outline ✅
 
 ![batch](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/773ab398-23f6-4f72-8f63-143b4a01b627)
 
-![image](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/7511a996-6a88-4325-9984-5f267b74ba39)
 
 
 ***
@@ -52,10 +51,10 @@ Text Autosizing  ✅ Batch Inputs ✅ Custom Colors ✅ Text Outline ✅
 
 Batch Inputs ✅
 
-This node writes rescaled images to the UI, and does not save any images to disk.
+A lightweight preview node based on ETN_SendImageWebSocket. It only displays to the UI and doesn't save anything to Output or Temp. It rescales the images and then generates a simple grid image in the UI. Its useful for previewing the contents of large image lists or batches (e.g. from preprocessors)
 
 Right click to copy the node as a PNG file, and then paste from the clipboard (e.g. to Discord or Github), or to save the image as a jfif file.
 
 ![CR Thumbnail Preview 2](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/505fd7b9-f85d-406d-a838-bc336e579bc3)
 
-
+![image](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/7511a996-6a88-4325-9984-5f267b74ba39)
