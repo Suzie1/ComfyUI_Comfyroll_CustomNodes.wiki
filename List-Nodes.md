@@ -38,3 +38,7 @@ Example using autorun to load text from a multiline list
 ### CR Integer Range List
 
 ![CR Integer Range List](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/09ea1d50-a651-4c78-92d5-d97456e79f76)
+
+***
+### CR Load Text List
+
