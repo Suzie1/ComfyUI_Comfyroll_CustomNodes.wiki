@@ -38,4 +38,11 @@ Allows easy switching between favorite models.
 
 ![CR Multiline Text 2](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/f0066a6e-94d5-4869-9d19-5a679206382b)
 
+***
+### CR Save Text To File
+
+![CR Save Text To File 2](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/19cf5aab-e2b4-46be-9a22-e6d0b481f490)
+
+![CR Save Text To File](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/65b0357e-db7f-486d-9421-2e6c07c39379)
+
 
