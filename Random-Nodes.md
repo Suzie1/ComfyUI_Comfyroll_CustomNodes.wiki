@@ -10,8 +10,10 @@
 | parameter | description | type | arguments |
 | :--- | :--- |  :--- |  :--- |
 | seed | the seed. | INT | default: 0, min: 0, max: 0xffffffffffffffff |
+
 ***
 ### CR Random Multiline Values
+
 | parameter | description | type | arguments |
 | :--- | :--- |  :--- |  :--- |
 | seed | the seed. | INT | default: 0, min: 0, max: 0xffffffffffffffff |
@@ -24,6 +26,12 @@
 ![CR Random Multiline Values](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/f94e1daf-a237-4d06-9732-8817ee7e621f)
 
 ![image](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/9636a672-1a85-4798-897f-279d4ea0fbb5)
+
+***
+### CR Random Multiline Colors
+
+![CR_Random_Multiline_Colors](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/94206b90-6f2e-44f3-a8e7-577a8c13cc9c)
+
 
 ***
 ### CR Random RGB Gradient
