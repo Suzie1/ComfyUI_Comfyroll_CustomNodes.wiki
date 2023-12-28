@@ -46,6 +46,8 @@ Text Autosizing  ✅ Batch Inputs ✅ Custom Colors ✅ Text Outline ✅
 
 ![image](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/a218ffb1-7f2c-4cb5-b1f8-433174de0dbe)
 
+![CR_02024_](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/650da795-0999-4af7-ac8b-12878436a375)
+
 ***
 ### CR Thumbnail Preview
 
