@@ -42,7 +42,7 @@ https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/Util
 ***
 ### CR Seed to Int
 
-This node was used to convert from the WAS CR Seed node, but has been superceded by CR Seed.
+This node was used to convert from the WAS Seed node, but has been superceded by CR Seed.
 
 | parameter | description | type | arguments |
 | :--- | :--- |  :--- |  :--- |
