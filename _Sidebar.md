@@ -17,7 +17,7 @@
 * [LoRA Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/LoRA-Nodes)
 * [Aspect Ratio Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/Aspect-Ratio-Nodes)
 * [Pipe Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/Pipe-Nodes)
-* [Animation Nodes (Iterative)](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/Animation-Nodes-(Iterative))
+* [Animation Nodes (Iterative)](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/Animation-Nodes)
 > * [Schedule Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/Schedule-Nodes)
 > * [Scheduler Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/Scheduler-Nodes)
 > * [Cycler Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/Cycler-Nodes)
