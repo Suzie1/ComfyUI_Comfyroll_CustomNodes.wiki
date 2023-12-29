@@ -53,6 +53,10 @@ Supports custom colors ✅
 | --- | --- | --- | --- |
 | `mode = sin_wave`<br/>`bar_style = gist_gray` | <img src="https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/1981520a-afa1-41f0-8c52-b4c199eb3261" width="192">  |  |  |
 
+**Demo Workflow**
+
+https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/Graphics/Pattern/CR_Style_Bars_demo1_v1.json
+
 ***
 ### CR Checker Pattern
 
