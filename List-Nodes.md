@@ -13,6 +13,10 @@ Example using autorun to load text from a multiline list
 
 ![image](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/e32a50e6-7d0c-4c80-a0c6-ff9528f24cf3)
 
+**Demo Workflow**
+
+https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/List/CR_Font_List_demo_v01.json
+
 ***
 ### CR Load Image List
 
