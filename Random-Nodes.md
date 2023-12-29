@@ -64,6 +64,10 @@ This node is designed to work with Image Generate Gradient from WAS nodes.
 
 ![RandomRGBGradient](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/499e6e3b-fa1d-4b5c-bf64-af87714380b6)
 
+**Demo Workflow**
+
+https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/Utils/Random/CR_Random_RGB_Gradient_demo1_v1json.json
+
 ***
 ### CR Random Panel Codes
 
