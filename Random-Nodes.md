@@ -43,6 +43,10 @@ Generates up to four random RGB strings (e.g. 93,201,160).
 
 ![CR_Random_Multiline_Colors](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/94206b90-6f2e-44f3-a8e7-577a8c13cc9c)
 
+**Demo Workflow**
+
+https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/Utils/Random/CR_Random_Multiline_Colors_demo_v1.json
+
 
 ***
 ### CR Random RGB Gradient
