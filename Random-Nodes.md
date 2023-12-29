@@ -7,6 +7,9 @@
 
 ***
 ### CR Random RGB
+
+Generates up to four random RGB strings (e.g. 93,201,160).
+
 | parameter | description | type | arguments |
 | :--- | :--- |  :--- |  :--- |
 | seed | the seed. | INT | default: 0, min: 0, max: 0xffffffffffffffff |
