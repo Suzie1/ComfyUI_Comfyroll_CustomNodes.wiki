@@ -71,3 +71,6 @@ For generating random panel codes to be used in the custom_panel_layout paramete
 
 ![RandomPanel3](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/a1bf5668-30cd-42aa-bfde-6fe684e1cc45)
 
+**Demo Workflow**
+
+https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/Utils/Random/CR_Random_Panel_Codes_demo_v1.json
