@@ -45,3 +45,7 @@ Mask output ✅ Supports batch processing ✅
 Reversed:
 
 ![CR_Vinette_Filter_Demo2_v01](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/113eda60-4f1b-4bea-baa6-283006879bee)
+
+**Demo Workflow**
+
+https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/Graphics/Filter/CR_Vignette_Filter_demo1_v01.json
