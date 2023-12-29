@@ -11,6 +11,8 @@
 | :--- | :--- |  :--- |  :--- |
 | seed | the seed. | INT | default: 0, min: 0, max: 0xffffffffffffffff |
 
+![image](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/33a7da95-9c3c-4972-9533-0a4d1d2ef18d)
+
 ***
 ### CR Random Multiline Values
 
