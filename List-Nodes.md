@@ -49,9 +49,13 @@ https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/List
 ### CR Load Text List
 
 ***
-### CR CR Intertwine_Lists
+### CR Intertwine_Lists
 
 ![CR_Intertwine_Lists](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/dd475665-1aba-4228-9bce-113fa6d50e5c)
+
+**Demo Workflow**
+
+https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/List/CR_Intertwine_Lists_demo_v1.json
 
 ***
 ### CR Binary To List
