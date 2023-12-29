@@ -49,4 +49,7 @@ https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/Othe
 
 ![CR Save Text To File](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/65b0357e-db7f-486d-9421-2e6c07c39379)
 
+**Demo Workflow**
+
+https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/Other/CR_Save_Text_To_file_demo_v01.json
 
