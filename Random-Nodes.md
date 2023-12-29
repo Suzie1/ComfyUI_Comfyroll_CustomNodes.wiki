@@ -1,9 +1,15 @@
 ### CR Random Hex Color
+
+Generates up to four random hex colors.
+
+Can be used with any hex color widget.
+
 | parameter | description | type | arguments |
 | :--- | :--- |  :--- |  :--- |
 | seed | the seed. | INT | default: 0, min: 0, max: 0xffffffffffffffff |
 
 ![random hex color](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/a5bb684e-c6fc-4ae2-84f8-984eee2ef03c)
+![CR Random Hex Color](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/2db0e321-7681-428b-b0ce-a0603415f8f1)
 
 ***
 ### CR Random RGB
