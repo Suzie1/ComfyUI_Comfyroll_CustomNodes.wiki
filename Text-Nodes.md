@@ -22,6 +22,10 @@ Linux Tested ✅ Batched Inputs ✅
 
 ![CR Simple Text Watermark](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/05e2450a-8ed2-4e49-912d-becd693eba17)
 
+**Demo Workflow**
+
+https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/Graphics/Text/CR_Simple_Text_Watermark_demo_v1.json
+
 ***
 ### CR Arabic Text RTL
 
