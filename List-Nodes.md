@@ -8,6 +8,10 @@ Example using autorun to load text from a multiline list
 
 ![CR_Text_List](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/4d45bdc1-f66d-47cc-b3ab-639e4ef98e22)
 
+**Demo Workflow**
+
+https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/List/CR_Text_List_demo_v01.json
+
 ***
 ### CR Font File List
 
