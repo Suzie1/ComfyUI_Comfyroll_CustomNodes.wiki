@@ -48,6 +48,10 @@ https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/List
 ***
 ### CR Load Text List
 
+**Demo Workflow**
+
+https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/List/CR_Load_Text_List_demo1_v1.json
+
 ***
 ### CR Intertwine_Lists
 
