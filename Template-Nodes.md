@@ -48,6 +48,12 @@ Text Autosizing  ✅ Batch Inputs ✅ Custom Colors ✅ Text Outline ✅
 
 ![CR_02024_](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/650da795-0999-4af7-ac8b-12878436a375)
 
+**Demo Workflow**
+
+https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/Graphics/Template/CR_Simple_Banner_demo_v1.json
+
+https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/Graphics/Template/CR_Simple_Banner_demo_v2.json
+
 ***
 ### CR Thumbnail Preview
 
