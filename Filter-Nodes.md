@@ -49,3 +49,5 @@ Reversed:
 **Demo Workflow**
 
 https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/Graphics/Filter/CR_Vignette_Filter_demo1_v01.json
+
+https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/Graphics/Filter/CR_Vignette_Filter_demo2_v01.json
