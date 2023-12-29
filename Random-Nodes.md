@@ -38,6 +38,10 @@ Generates up to four random RGB strings (e.g. 93,201,160).
 
 ![image](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/9636a672-1a85-4798-897f-279d4ea0fbb5)
 
+**Demo Workflow**
+
+https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/Utils/Random/CR_Random_Multiline_Values_demo_v1.json
+
 ***
 ### CR Random Multiline Colors
 
