@@ -23,6 +23,12 @@ Here are some example uses:
 
 ![ComfyUI_temp_jvdrk_00167_](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/1ab7d31e-9221-446f-8b98-01b7df5b03ef)
 
+**Demo Workflow**
+
+https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/Graphics/Layout/CR_Image_Grid_Panel_demo1_v01.json
+
+https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/Graphics/Layout/CR_Image_Grid_Panel_demo2_v01.json
+
 ***
 ## CR Image Border
 
