@@ -14,6 +14,12 @@
 
 ![upscale1](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/8bb68903-2071-4a38-9314-f5d1cf33946f)
 
+**Demo Workflow**
+
+https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/Upscale/Comfyroll_Upscale_Demo1_v01.json
+
+https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/Upscale/Comfyroll_Upscale_Demo2_v01.json
+
 ***
 ### CR Multi Upscale Stack
 
