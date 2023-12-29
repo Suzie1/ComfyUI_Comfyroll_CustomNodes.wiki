@@ -1,4 +1,5 @@
 ### CR Prompt Scheduler
+
 | parameter           | description                   | type   | arguments                                          |
 | :------------------ | :---------------------------- | :----- | :------------------------------------------------- |
 | mode               | Mode                          | COMBO   | `Default Prompt` `Keyframe List` `Schedule`    |
@@ -11,6 +12,8 @@
 | keyframe_list  | Keyframe List       | STRING   | multiline: True, default: "keyframe list"|
 | prepend_text   | Prepend Text        | STRING   | multiline: True, default: "prepend text" |
 | append_text    | Append Text         | STRING   | multiline: True, default: "append text"  |
+
+![CR_Prompt_Schedule_demo1](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/20577682-3c36-43b9-bc29-f8cb8b8c4c3c)
 
 ***
 ### CR Simple Prompt Scheduler
