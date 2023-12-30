@@ -44,6 +44,8 @@ https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/List
 
 ![CR Float Range List](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/55b89ddc-6f78-48ba-adff-0d3bd409f65e)
 
+![image](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/15808c57-e576-4b7e-8c98-3830f598eb92)
+
 ***
 ### CR Integer Range List
 
