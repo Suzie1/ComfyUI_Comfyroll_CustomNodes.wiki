@@ -61,7 +61,7 @@ https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/List
 ***
 ### CR Intertwine_Lists
 
-![CR_Intertwine_Lists](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/dd475665-1aba-4228-9bce-113fa6d50e5c)
+![bitlist to schedule](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/b0e20200-a737-4c31-a60f-5dd243150632)
 
 **Demo Workflow**
 
