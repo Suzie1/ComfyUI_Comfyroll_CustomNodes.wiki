@@ -8,6 +8,10 @@ Example using autorun to load text from a multiline list
 
 ![CR_Text_List](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/4d45bdc1-f66d-47cc-b3ab-639e4ef98e22)
 
+Example using auto-run to process multiple prompts in a continuous loop
+
+![AutorunMultiplePrompts](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/106a6054-922a-4097-ab7c-c2b62e6ab8a7)
+
 **Demo Workflow**
 
 https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/List/CR_Text_List_demo_v01.json
