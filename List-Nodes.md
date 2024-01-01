@@ -1,6 +1,6 @@
 ### CR Text List
 
-Example load texting from a multiline list in a single batch
+Example of loading text from a multiline list in a single batch
 
 ![image](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/250ef76e-10a9-47cc-9fc2-098fa3a75846)
 
@@ -12,9 +12,21 @@ Example using auto-run to process multiple prompts in a continuous loop
 
 ![AutorunMultiplePrompts](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/106a6054-922a-4097-ab7c-c2b62e6ab8a7)
 
-**Demo Workflow**
+**Demo Workflows**
 
-https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/List/CR_Text_List_demo_v01.json
+https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/List/CR_Text_List_demo_v1.json
+https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/List/CR_Text_List_demo_v2.json
+
+***
+### CR Prompt List
+
+Example using of running multiple prompts in a single batch
+
+![CR Prompt List](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/3dab92a4-cd5a-4ee5-9997-e2f9ae39c9f0)
+
+**Demo Workflows**
+
+https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/List/CR_Pompt_List_demo_v1.json
 
 ***
 ### CR Font File List
@@ -23,7 +35,7 @@ https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/List
 
 **Demo Workflow**
 
-https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/List/CR_Font_List_demo_v01.json
+https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/List/CR_Font_List_demo_v1.json
 
 ***
 ### CR Load Image List
