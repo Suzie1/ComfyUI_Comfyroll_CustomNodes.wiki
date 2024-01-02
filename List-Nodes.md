@@ -96,4 +96,4 @@ https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/List
 ***
 ### CR XY Product
 
-![image](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/d7d844a3-73e0-45ce-915f-94df434f0bc6)
+![CR XY Product2](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/df7747ac-3ff2-4195-8671-7aa1acf983af)
