@@ -92,3 +92,8 @@ https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/List
 ### CR Binary To Bit List
 
 ![fruity loops](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/a52a379e-f44f-40b4-b988-1ca6b63c5db1)
+
+***
+### CR XY Product
+
+![image](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/d7d844a3-73e0-45ce-915f-94df434f0bc6)
