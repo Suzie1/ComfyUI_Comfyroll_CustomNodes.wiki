@@ -89,6 +89,6 @@ https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/List
 https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/List/CR_Intertwine_Lists_demo_v1.json
 
 ***
-### CR Binary To List
+### CR Binary To Bit List
 
 ![fruity loops](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/a52a379e-f44f-40b4-b988-1ca6b63c5db1)
