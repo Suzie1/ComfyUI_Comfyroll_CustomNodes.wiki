@@ -80,7 +80,7 @@ https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/List
 https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/List/CR_Load_Text_List_demo1_v1.json
 
 ***
-### CR Intertwine_Lists
+### CR Intertwine Lists
 
 ![bitlist to schedule](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/b0e20200-a737-4c31-a60f-5dd243150632)
 
