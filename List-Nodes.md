@@ -29,6 +29,11 @@ Example using of running multiple prompts in a single batch
 https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/List/CR_Pompt_List_demo_v1.json
 
 ***
+### CR Simple List
+
+![image](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/cce07d55-fa7c-405c-afbf-5006459d2b16)
+
+***
 ### CR Font File List
 
 ![image](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/e32a50e6-7d0c-4c80-a0c6-ff9528f24cf3)
