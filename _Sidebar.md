@@ -8,6 +8,7 @@
 > * [Filter Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/Filter-Nodes)
 > * [Layout Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/Layout-Nodes)
 > * [Graphics Utility Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/Graphics-Utility-Nodes)
+* [Core Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/Core-Nodes)
 * [List Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/List-Nodes)
 * [Model Merge Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/Model-Merge-Nodes)
 * [Upscale Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/Upscale-Nodes)
@@ -32,5 +33,4 @@
 > * [Conversion Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/Conversion-Nodes)
 > * [Index Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/Index-Nodes)
 > * [Random Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/Random-Nodes)
-* [Other Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/Other-Nodes)
 * [Legacy Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/Legacy-Nodes)
