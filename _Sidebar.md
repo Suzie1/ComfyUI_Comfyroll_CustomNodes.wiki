@@ -1,7 +1,7 @@
 [Home](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/wiki)
 
 * [Core Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/Core-Nodes)
-> * [Essemtial Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/Core-Nodes)
+> * [Essemtial Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/Essemtial-Nodes)
 > * [Aspect Ratio Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/Aspect-Ratio-Nodes)
 > * [List Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/List-Nodes)
 > * [Model Merge Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/Model-Merge-Nodes)
