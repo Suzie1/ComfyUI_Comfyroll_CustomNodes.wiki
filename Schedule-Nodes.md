@@ -43,6 +43,7 @@
 | input_file_path    | Input file path     | STRING | multiline: False, default: ""                 |
 | file_name          | File name           | STRING | multiline: False, default: ""                 |
 | file_extension     | File extension      | COMBO  | `txt` `csv`                                    |
+
 ***
 ### CR Schedule Input Switch
 | parameter  | description          | type    | arguments                                    |
@@ -51,7 +52,12 @@
 | schedule1  | Schedule 1           | SCHEDULE|                                             |
 | schedule2  | Schedule 2           | SCHEDULE|                                             |
 
-Images:
+***
+### CR Bit Schedule
+
+![CR Bit Schedule](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/100947d7-1fef-4518-a633-94566eede4a2)
+
+## Images:
 
 ![combine](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/210c9340-7194-4119-8a10-eeefb8a3111f)
 
