@@ -97,3 +97,11 @@ https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/List
 ### CR XY Product
 
 ![CR XY Product2](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/df7747ac-3ff2-4195-8671-7aa1acf983af)
+
+***
+### CR Text Cycler
+
+![image](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/d92baea8-9e6e-453d-a195-97319e66ea92)
+
+***
+### CR Value Cycler
