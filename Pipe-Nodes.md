@@ -1,13 +1,26 @@
+# Data Bus Nodes
+
+***
+### CR Data Bus In
+
+***
+### CR Data Bus Out
+
+![data bus](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/23737b2f-2dae-44ce-86aa-cc41f67a0830)
+
 # Module Nodes
 
 ![custom_nodes_image13](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/62d5183b-8662-460a-9c79-608f7f3ce1b2)
 
 ***
 ### CR Module Pipe Loader
+
 ***
 ### CR Module Input
+
 ***
 ### CR Module Output
+
 ***
 # Pipe Nodes
 
