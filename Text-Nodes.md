@@ -27,6 +27,11 @@ Linux Tested ✅ Batched Inputs ✅
 https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/Graphics/Text/CR_Simple_Text_Watermark_demo_v1.json
 
 ***
+### CR Select Font
+
+![CR Select Font](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/f1a58d73-fc5b-4e2e-9dbe-a39f811cd1c2)
+
+***
 ### CR Arabic Text RTL
 
 This node is temporarily disabled.
