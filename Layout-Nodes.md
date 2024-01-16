@@ -63,6 +63,10 @@ https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/Grap
 
 ![CR Overlay Transparent Image](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/5ba2ed56-5e88-45ea-97ca-80fcf03a6de3)
 
+**Image overlayed on a mobile phone template**
+
+![ComfyUI_temp_jvdrk_00005_](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/6ccf75e7-d258-4830-9b32-32b8a218099c)
+
 **Spinning overlay image using Auto Queue**
 
 To autorun, tick Extra Options, set batch Count to 1, and tick Auto Queue then press Queue Prompt. To stop, untick Auto Queue.
