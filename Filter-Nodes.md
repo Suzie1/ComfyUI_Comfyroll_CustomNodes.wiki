@@ -46,8 +46,8 @@ Reversed:
 
 ![CR_Vinette_Filter_Demo2_v01](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/113eda60-4f1b-4bea-baa6-283006879bee)
 
-**Demo Workflow**
+**Demo Workflow** (right click to save from link)
 
-https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/Graphics/Filter/CR_Vignette_Filter_demo1_v01.json
+[CR_Vignette_Filter_demo1.json](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/raw/main/workflows/Graphics/Filter/CR_Vignette_Filter_demo1.json)
 
-https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/Graphics/Filter/CR_Vignette_Filter_demo2_v01.json
+[CR_Vignette_Filter_demo2.json](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/raw/main/workflows/Graphics/Filter/CR_Vignette_Filter_demo2.json)
