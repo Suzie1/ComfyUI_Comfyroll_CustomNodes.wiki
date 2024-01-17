@@ -74,7 +74,7 @@ Example using of running multiple prompts in a single batch
 
 **Demo Workflow**
 
-[CR_Load_Text_List_demo1_v1.json](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/List/CR_Load_Text_List_demo1_v1.json)
+[CR_Load_Text_List_demo1.json](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/List/CR_Load_Text_List_demo1.json)
 
 ***
 ### CR Intertwine Lists
