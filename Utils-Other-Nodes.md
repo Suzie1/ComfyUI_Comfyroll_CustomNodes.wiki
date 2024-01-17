@@ -20,6 +20,8 @@
 
 ![CR_Get_Parameter_From_Prompt](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/e2922a92-656a-43a7-b994-cc0a87267ba7)
 
+**Demo Workflow** (right click to save from link)
+
 [CR_Get_Parameter_From_Folder_demo1.json](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/raw/main/workflows/Utils/Other/CR_Get_Parameter_From_Folder_demo1.json)
 
 ***
@@ -35,4 +37,5 @@ Used for setting values on input switches, the output is either 1, 2, 3, or 4.
 
 ![CR Set Switch From String](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/c8da2cc2-d030-4496-87a7-7b1e51183a9a)
 
+[CR_Set_Switch_From_String_demo1.json](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/raw/main/workflows/Utils/Other/CR_Set_Switch_From_String_demo1.json)
 
