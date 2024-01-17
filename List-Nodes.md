@@ -12,9 +12,9 @@ Example using auto-run to process multiple prompts in a continuous loop
 
 ![AutorunMultiplePrompts](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/106a6054-922a-4097-ab7c-c2b62e6ab8a7)
 
-**Demo Workflows**
+**Demo Workflows** (right click to save from link)
 
-[CR_Text_List_demo1.json](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/List/CR_Text_List_demo1.json)
+[CR_Text_List_demo1.json](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/raw/main/workflows/List/CR_Text_List_demo1.json)
 
 [CR_Text_List_demo2.json](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/List/CR_Text_List_demo2.json)
 
@@ -35,9 +35,9 @@ Example using of running multiple prompts in a single batch
 
 ![image](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/e32a50e6-7d0c-4c80-a0c6-ff9528f24cf3)
 
-**Demo Workflow**
+**Demo Workflow** (right click to save from link)
 
-[CR_Font_File_List_demo1.json](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/List/CR_Font_File_List_demo1.json)
+[CR_Font_File_List_demo1.json](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/raw/main/workflows/List/CR_Font_File_List_demo1.json)
 
 ***
 ### CR Load Image List
@@ -72,18 +72,18 @@ Example using of running multiple prompts in a single batch
 
 ![CR Load Text List](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/bcb61747-ea99-4bbc-a6eb-ee5077849934)
 
-**Demo Workflow**
+**Demo Workflow** (right click to save from link)
 
-[CR_Load_Text_List_demo1.json](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/List/CR_Load_Text_List_demo1.json)
+[CR_Load_Text_List_demo1.json](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/raw/main/workflows/List/CR_Load_Text_List_demo1.json)
 
 ***
 ### CR Intertwine Lists
 
 ![bitlist to schedule](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/b0e20200-a737-4c31-a60f-5dd243150632)
 
-**Demo Workflow**
+**Demo Workflow** (right click to save from link)
 
-[CR_Intertwine_Lists_demo1.json](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/List/CR_Intertwine_Lists_demo1.json)
+[CR_Intertwine_Lists_demo1.json](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/raw/main/workflows/List/CR_Intertwine_Lists_demo1.json)
 
 ***
 ### CR Binary To Bit List
@@ -95,9 +95,9 @@ Example using of running multiple prompts in a single batch
 
 ![CR XY Product2](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/df7747ac-3ff2-4195-8671-7aa1acf983af)
 
-**Demo Workflow**
+**Demo Workflow** (right click to save from link)
 
-[CR_XY_Product_demo1.json](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/List/CR_XY_Product_demo1.json)
+[CR_XY_Product_demo1.json](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/raw/main/workflows/List/CR_XY_Product_demo1.json)
 
 ***
 ### CR Text Cycler
