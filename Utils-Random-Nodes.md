@@ -40,7 +40,7 @@ Generates up to four random RGB strings (e.g. 93,201,160).
 
 **Demo Workflow**
 
-https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/Utils/Random/CR_Random_Multiline_Values_demo_v1.json
+https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/Utils/Random/CR_Random_Multiline_Values_demo1.json
 
 ***
 ### CR Random Multiline Colors
@@ -49,7 +49,7 @@ https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/Util
 
 **Demo Workflow**
 
-https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/Utils/Random/CR_Random_Multiline_Colors_demo_v1.json
+https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/Utils/Random/CR_Random_Multiline_Colors_demo1.json
 
 
 ***
@@ -66,7 +66,7 @@ This node is designed to work with Image Generate Gradient from WAS nodes.
 
 **Demo Workflow**
 
-https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/Utils/Random/CR_Random_RGB_Gradient_demo1_v1json.json
+https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/Utils/Random/CR_Random_RGB_Gradient_demo1.json
 
 ***
 ### CR Random Panel Codes
@@ -77,4 +77,4 @@ For generating random panel codes to be used in the custom_panel_layout paramete
 
 **Demo Workflow**
 
-https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/Utils/Random/CR_Random_Panel_Codes_demo_v1.json
+https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/Utils/Random/CR_Random_Panel_Codes_demo1.json
