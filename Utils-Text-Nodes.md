@@ -28,4 +28,4 @@ https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/Othe
 
 **Demo Workflow**
 
-https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/Other/CR_Save_Text_To_file_demo1.json
+https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/raw/main/workflows/Other/CR_Save_Text_To_file_demo1.json
