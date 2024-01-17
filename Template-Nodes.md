@@ -16,14 +16,13 @@ Text Autosizing  ✅ Batch Inputs ✅ Custom Colors ✅ Text Outline ✅
 
 ![batch](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/773ab398-23f6-4f72-8f63-143b4a01b627)
 
-**Demo Workflow**
+**Demo Workflow** (right click to save from link)
 
-https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/Graphics/Template/CR_Simple_Meme_Template_Demo1_v01.json
+[CR_Simple_Meme_Template_Demo1.json](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/raw/main/workflows/Graphics/Template/CR_Simple_Meme_Template_Demo1.json)
 
-https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/Graphics/Template/CR_Simple_Meme_Template_Demo2_v01.json
+[CR_Simple_Meme_Template_Demo2.json](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/raw/main/workflows/Graphics/Template/CR_Simple_Meme_Template_Demo2.json)
 
-https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/Graphics/Template/CR_Simple_Meme_Template_Demo3_v01.json
-
+[CR_Simple_Meme_Template_Demo3.json](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/raw/main/workflows/Graphics/Template/CR_Simple_Meme_Template_Demo3.json)
 
 ***
 ### CR Comic Panel Templates
