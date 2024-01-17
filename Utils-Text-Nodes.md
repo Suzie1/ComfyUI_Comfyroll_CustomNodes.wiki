@@ -8,7 +8,7 @@
 
 **Demo Workflow** (right click to save from link)
 
-https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/raw/main/workflows/Other/CR_Multiline_Text_demo1.json
+[CR_Multiline_Text_demo1.json](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/raw/main/workflows/Other/CR_Multiline_Text_demo1.json)
 
 ***
 ### CR Split String
@@ -17,7 +17,7 @@ https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/raw/main/workflows/Other
 
 **Demo Workflow** (right click to save from link)
 
-https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/raw/main/workflows/Other/CR_Split_String_demo1.json
+[CR_Split_String_demo1.json](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/raw/main/workflows/Other/CR_Split_String_demo1.json)
 
 ***
 ### CR Save Text To File
@@ -28,4 +28,4 @@ https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/raw/main/workflows/Other
 
 **Demo Workflow** (right click to save from link)
 
-https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/raw/main/workflows/Other/CR_Save_Text_To_file_demo1.json
+[CR_Save_Text_To_file_demo1.json](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/raw/main/workflows/Other/CR_Save_Text_To_file_demo1.json)
