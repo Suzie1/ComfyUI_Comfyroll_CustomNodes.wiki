@@ -4,7 +4,7 @@
 
 **Demo Workflow** (right click to save from link)
 
-[CR_Gradient_Nodes_v1.json](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/raw/main/workflows/Graphics/Pattern/CR_Gradient_Nodes_v1.json)
+[CR_Gradient_Nodes1.json](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/raw/main/workflows/Graphics/Pattern/CR_Gradient_Nodes1.json)
 
 ***
 ### CR Halftone Grid
@@ -55,7 +55,7 @@ Supports custom colors ✅
 
 **Demo Workflow** (right click to save from link)
 
-[CR_Style_Bars_demo1_v1.json](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/raw/main/workflows/Graphics/Pattern/CR_Style_Bars_demo1_v1.json)
+[CR_Style_Bars_demo1.json](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/raw/main/workflows/Graphics/Pattern/CR_Style_Bars_demo1.json)
 
 ***
 ### CR Checker Pattern
