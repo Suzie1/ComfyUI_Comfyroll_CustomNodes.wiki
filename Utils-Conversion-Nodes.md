@@ -12,7 +12,7 @@ https://math.stackexchange.com/questions/3448/rules-for-rounding-positive-and-ne
 
 **Demo Workflow**
 
-https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/Utils/Conversion/CR_String_To_Number_demo_v01.json
+https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/Utils/Conversion/CR_String_To_Number_demo1.json
 
 ***
 ### CR String To Combo
