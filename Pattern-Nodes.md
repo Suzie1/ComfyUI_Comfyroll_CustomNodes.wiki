@@ -2,9 +2,9 @@
 
 ![Gradient Nodes v3](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/0b27d573-d885-41d8-b6a5-902db60432ea)
 
-**Demo**
+**Demo Workflow** (right click to save from link)
 
-https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/Graphics/Pattern/CR_Gradient_Nodes_v1.json
+[CR_Gradient_Nodes_v1.json](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/raw/main/workflows/Graphics/Pattern/CR_Gradient_Nodes_v1.json)
 
 ***
 ### CR Halftone Grid
@@ -53,9 +53,9 @@ Supports custom colors ✅
 | --- | --- | --- | --- |
 | `mode = sin_wave`<br/>`bar_style = gist_gray` | <img src="https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/1981520a-afa1-41f0-8c52-b4c199eb3261" width="192">  |  |  |
 
-**Demo Workflow**
+**Demo Workflow** (right click to save from link)
 
-https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/Graphics/Pattern/CR_Style_Bars_demo1_v1.json
+[CR_Style_Bars_demo1_v1.json](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/raw/main/workflows/Graphics/Pattern/CR_Style_Bars_demo1_v1.json)
 
 ***
 ### CR Checker Pattern
@@ -110,9 +110,9 @@ Supports custom colors ✅
 | `x`<br/>`x` | <img src="https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/bd3bc846-62e7-4730-86b7-8a2b33248773" width="192">  | `x`<br/>`x` | <img src="https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/68ce057c-0119-4774-86f6-cad2a2a2995b" width="192"> |
 | `x`<br/>`x` | <img src="https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/d21ee7f5-09a8-42e8-b589-763cce37c148" width="192"> |
 
-**Demo**
+**Demo Workflow** (right click to save from link)
 
-https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/Graphics/Pattern/CR_Starburst_Lines_demo_v01.json
+[CR_Starburst_Lines_demo1.json](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/raw/main/workflows/Graphics/Pattern/CR_Starburst_Lines_demo1.json)
 
 ***
 ### CR Starburst Colors
