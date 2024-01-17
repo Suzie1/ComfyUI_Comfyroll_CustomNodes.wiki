@@ -20,6 +20,8 @@
 
 ![CR_Get_Parameter_From_Prompt](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/e2922a92-656a-43a7-b994-cc0a87267ba7)
 
+[CR_Get_Parameter_From_Folder_demo1.json](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/raw/main/workflows/Utils/Other/CR_Get_Parameter_From_Folder_demo1.json)
+
 ***
 ### CR Math Operation
 
