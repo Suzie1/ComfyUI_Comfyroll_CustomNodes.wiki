@@ -83,7 +83,7 @@ Example using of running multiple prompts in a single batch
 
 **Demo Workflow**
 
-![CR_Intertwine_Lists_demo1.json](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/List/CR_Intertwine_Lists_demo1.json)
+[CR_Intertwine_Lists_demo1.json](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/List/CR_Intertwine_Lists_demo1.json)
 
 ***
 ### CR Binary To Bit List
@@ -97,7 +97,7 @@ Example using of running multiple prompts in a single batch
 
 **Demo Workflow**
 
-![CR_XY_Product_demo1.json](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/List/CR_XY_Product_demo1.json)
+[CR_XY_Product_demo1.json](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/List/CR_XY_Product_demo1.json)
 
 ***
 ### CR Text Cycler
