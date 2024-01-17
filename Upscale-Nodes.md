@@ -35,7 +35,7 @@
 | `rescale_factor_3`  | Rescale factor for option 3.                            | FLOAT  | default: 2, min: 0.01, max: 16.0, step: 0.01                                         |
 **Demo Workflow**
 
-[CR_Multi_Upscale_Stack_demo1.json](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/UpscaleCR_Multi_Upscale_Stack_demo1.json)
+[CR_Multi_Upscale_Stack_demo1.json](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/Upscale/CR_Multi_Upscale_Stack_demo1.json)
 
 ***
 ### CR Apply Multi Upscale
