@@ -42,6 +42,7 @@ The node must have at least one valid input.
 | latent2 | The second latent. | LATENT |  |
 
 ![CR Latent Input Switch](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/eb3dd2d6-366c-4220-b8bf-a6c5e7142fa7)
+
 ***
 ### CR Conditioning Input Switch
 
@@ -106,7 +107,8 @@ The node must have at least one valid input.
 ![image](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/81bdc78a-03d1-4af8-b31b-cea888dfff75)
 
 **Demo Workflow** (right click to save from link)
-[CR_Text_Input_Switch_demo1.json](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/Utils/Logic/CR_Text_Input_Switch_demo1.json)
+
+[CR_Text_Input_Switch_demo1.json](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/raw/main/workflows/Utils/Logic/CR_Text_Input_Switch_demo1.json)
 
 ***
 ### CR Text Input Switch (4 way)
