@@ -16,7 +16,7 @@
 
 **Demo Workflow**
 
-[CR_Upscale_Image_demo1.json](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/Upscale/CR_Upscale_Image_demo1)
+[CR_Upscale_Image_demo1.json](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/Upscale/CR_Upscale_Image_demo1.json)
 
 ***
 ### CR Multi Upscale Stack
