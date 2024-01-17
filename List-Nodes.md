@@ -37,7 +37,7 @@ Example using of running multiple prompts in a single batch
 
 **Demo Workflow**
 
-[CR_Font_List_demo1.json](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/List/CR_Font_List_demo1.json)
+[CR_Font_File_List_demo1.json](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/List/CR_Font_File_List_demo1.json)
 
 ***
 ### CR Load Image List
