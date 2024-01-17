@@ -12,6 +12,10 @@
 
 ![CR Set Value On Binary 2](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/e421cf66-675a-491d-9b94-f3f8f1a69c83)
 
+**Demo Workflow** (right click to save from link)
+
+[CR_Set_Value_On_Binary_demo1.json](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/raw/main/workflows/Utils/Other/CR_Set_Value_On_Binary_demo1.json)
+
 ***
 ### CR Set Value on String
 
@@ -36,6 +40,8 @@
 Used for setting values on input switches, the output is either 1, 2, 3, or 4.
 
 ![CR Set Switch From String](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/c8da2cc2-d030-4496-87a7-7b1e51183a9a)
+
+**Demo Workflow** (right click to save from link)
 
 [CR_Set_Switch_From_String_demo1.json](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/raw/main/workflows/Utils/Other/CR_Set_Switch_From_String_demo1.json)
 
