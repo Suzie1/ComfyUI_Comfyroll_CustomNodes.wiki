@@ -79,6 +79,6 @@ Right click to copy the node as a PNG file, and then paste from the clipboard (e
 
 ![Capture](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/28b1cfd6-b252-4b54-adfc-ebcff0f98571)
 
-**Demo Workflow**
+**Demo Workflow** (right click to save from link)
 
-https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/Graphics/Template/CR_Thumbnail_Preview_demo1_v1.json
+[CR_Thumbnail_Preview_demo1.json](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/raw/main/workflows/Graphics/Template/CR_Thumbnail_Preview_demo1.json)
