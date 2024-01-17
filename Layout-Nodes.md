@@ -2,9 +2,9 @@
 ***
 ## CR Page Layout
 
-![CR Page Layout](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/b5e4dba7-49fa-453d-a7f4-05a20645af93)
+![CR Page Layout](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/b5e4dba7-49fa-453d-a7f4-05a20645af93)
 
-![ComfyUI_temp_jeydt_00006_](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/f54697e9-e831-42fe-a231-9e2187e1f6ad)
+![ComfyUI_temp_jeydt_00006_](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/f54697e9-e831-42fe-a231-9e2187e1f6ad)
 
 ***
 ## CR Image Grid Panel
@@ -23,11 +23,11 @@ Here are some example uses:
 
 ![ComfyUI_temp_jvdrk_00167_](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/1ab7d31e-9221-446f-8b98-01b7df5b03ef)
 
-**Demo Workflow**
+**Demo Workflow** (right click to save from link)
 
-https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/Graphics/Layout/CR_Image_Grid_Panel_demo1_v01.json
+https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/raw/main/workflows/Graphics/Layout/CR_Image_Grid_Panel_demo1_v01.json
 
-https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/Graphics/Layout/CR_Image_Grid_Panel_demo2_v01.json
+https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/raw/main/workflows/Graphics/Layout/CR_Image_Grid_Panel_demo2_v01.json
 
 ***
 ## CR Image Border
@@ -39,9 +39,9 @@ Supports batch processing ✅
 
 ![image](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/deae31e2-d4c7-443d-9dd0-159388fccb64)
 
-**Demo Workflow**
+**Demo Workflow** (right click to save from link)
 
-https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/Graphics/Layout/CR_Feathered_Border_demo_v01.json
+[CR_Feathered_Border_demo1.json](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/raw/main/workflows/Graphics/Layout/CR_Feathered_Border_demo1.json)
 
 ***
 ## CR Color Panel
