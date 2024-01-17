@@ -97,13 +97,17 @@ The node must have at least one valid input.
 
 The node must have at least one valid input.
 
-![image](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/81bdc78a-03d1-4af8-b31b-cea888dfff75)
-
 | parameter | description | type | arguments |
 | :--- | :--- |  :--- |  :--- |
 | Input | Picking which text to go with. | INT | default: 1, min: 1, max: 2 |
 | text1 | The first text. | STRING |  |
 | text2 | The second text. | STRING |  |
+
+![image](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/81bdc78a-03d1-4af8-b31b-cea888dfff75)
+
+**Demo Workflow** (right click to save from link)
+[CR_Text_Input_Switch_demo1.json](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/Utils/Logic/CR_Text_Input_Switch_demo1.json)
+
 ***
 ### CR Text Input Switch (4 way)
 
