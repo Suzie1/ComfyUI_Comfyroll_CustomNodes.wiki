@@ -85,7 +85,7 @@ To autorun, tick Extra Options, set batch Count to 1, and tick Auto Queue then p
         Returns:
             torch.Tensor: Resulting image tensor.
 
-**Demo Workflow**
+**Demo Workflow** (right click to save from link)
 
-https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/Graphics/Layout/CR_Overlay_Transparent_Image_demo2_v01.json
+[CR_Overlay_Transparent_Image_demo2.json](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/raw/main/workflows/Graphics/Layout/CR_Overlay_Transparent_Image_demo2.json)
 
