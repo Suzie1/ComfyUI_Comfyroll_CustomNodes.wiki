@@ -25,9 +25,9 @@ Here are some example uses:
 
 **Demo Workflow** (right click to save from link)
 
-https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/raw/main/workflows/Graphics/Layout/CR_Image_Grid_Panel_demo1_v01.json
+[CR_Image_Grid_Panel_demo1.json](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/raw/main/workflows/Graphics/Layout/CR_Image_Grid_Panel_demo1.json)
 
-https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/raw/main/workflows/Graphics/Layout/CR_Image_Grid_Panel_demo2_v01.json
+[CR_Image_Grid_Panel_demo2.json](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/raw/main/workflows/Graphics/Layout/CR_Image_Grid_Panel_demo2.json)
 
 ***
 ## CR Image Border
