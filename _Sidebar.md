@@ -18,7 +18,6 @@
 > * [Template Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/Template-Nodes)
 > * [Filter Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/Filter-Nodes)
 > * [Layout Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/Layout-Nodes)
-> * [Graphics Utility Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/Graphics-Utility-Nodes)
 * [Animation Nodes (Iterative)](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/Animation-Nodes)
 > * [Schedule Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/Schedule-Nodes)
 > * [Scheduler Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/Scheduler-Nodes)
