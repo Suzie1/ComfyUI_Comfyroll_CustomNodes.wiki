@@ -22,9 +22,9 @@ Linux Tested ✅ Batched Inputs ✅
 
 ![CR Simple Text Watermark](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes/assets/42118269/05e2450a-8ed2-4e49-912d-becd693eba17)
 
-**Demo Workflow**
+**Demo Workflow** (right click to save from link)
 
-https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/Graphics/Text/CR_Simple_Text_Watermark_demo_v1.json
+[CR_Simple_Text_Watermark_demo1.json](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/raw/main/workflows/Graphics/Text/CR_Simple_Text_Watermark_demo1.json)
 
 ***
 ### CR Select Font
