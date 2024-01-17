@@ -10,9 +10,9 @@ https://math.stackexchange.com/questions/3448/rules-for-rounding-positive-and-ne
 
 ![CR String to Number](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/ecbd5403-9b65-48bb-addf-3f36748c7974)
 
-**Demo Workflow**
+**Demo Workflow** (right click to save from link)
 
-https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/Utils/Conversion/CR_String_To_Number_demo1.json
+[CR_String_To_Number_demo1.json](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/raw/main/workflows/Utils/Conversion/CR_String_To_Number_demo1.json)
 
 ***
 ### CR String To Combo
