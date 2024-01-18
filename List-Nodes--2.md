@@ -12,8 +12,11 @@ Deprecated
 ***
 ### CR Text List Simple
 Deprecated
+
 ***
 ### CR Image List
-                                            |
+Deprecated
+
 ***
 ### CR Image List Simple
+Deprecated
