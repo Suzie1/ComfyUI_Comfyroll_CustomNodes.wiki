@@ -101,5 +101,4 @@ Grid options: 2x2, 3x3, 4x4, 5x5, 6x6
 
 **Demo Workflow** (right click to save from link)
 
-[CR_Seamless_Checker_demo1.json](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/raw/main/workflows/Graphics/Template/
-CR_Seamless_Checker_demo1.json)
+[CR_Seamless_Checker_demo1.json](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/raw/main/workflows/Graphics/Template/CR_Seamless_Checker_demo1.json)
