@@ -92,4 +92,14 @@ Right click to copy the node as a PNG file, and then paste from the clipboard (e
 
 [CR_Simple_Image_Compare_demo1.json](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/raw/main/workflows/Graphics/Template/CR_Simple_Image_Compare_demo1.json)
 
+***
+### CR Seamless Checker
 
+Grid options: 2x2, 3x3, 4x4, 5x5, 6x6
+
+![CR Seamless Checker](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/3c100cac-db9c-445d-8285-fb0a81594f25)
+
+**Demo Workflow** (right click to save from link)
+
+[CR_Seamless_Checker_demo1.json](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/raw/main/workflows/Graphics/Template/
+CR_Seamless_Checker_demo1.json)
