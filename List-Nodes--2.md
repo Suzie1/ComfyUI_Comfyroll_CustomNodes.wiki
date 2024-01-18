@@ -1,22 +1,7 @@
-### CR Model List
-Deprecated
-
-***
-### CR LoRA List
-Deprecated
-
-***
-### CR Text List
-Deprecated
-
-***
-### CR Text List Simple
-Deprecated
-
-***
-### CR Image List
-Deprecated
-
-***
-### CR Image List Simple
-Deprecated
+Deprecated nodes
+CR Model List
+CR LoRA List
+CR Text List
+CR Text List Simple
+CR Image List
+CR Image List Simple
