@@ -28,3 +28,7 @@ Demo workflow - right-click and 'Save link as' to download
 
 ![image](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/231a425e-43d8-46a0-a2a4-c741f8e57707)
 
+***
+### CR Aspect Ratio For Print
+
+![image](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/1eb15670-67df-4fc1-89d3-0010a0ad6f65)
