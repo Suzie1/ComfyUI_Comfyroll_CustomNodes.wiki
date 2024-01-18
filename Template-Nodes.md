@@ -86,7 +86,7 @@ Right click to copy the node as a PNG file, and then paste from the clipboard (e
 ***
 ### CR Simple Image Compare
 
-![ComfyUI_temp_jvdrk_00006_](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/0582d8ea-b7b6-4330-89ae-016e5127e7f9)
+![ComfyUI_temp_jvdrk_00007_](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/assets/42118269/954b33ca-df89-4001-816f-c4555fae5b53)
 
 **Demo Workflow** (right click to save from link)
 
