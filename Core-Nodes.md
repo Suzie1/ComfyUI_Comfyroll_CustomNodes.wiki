@@ -4,8 +4,10 @@
 
 ***
 ### CR Integer Multiple
+
 ***
 ### CR Latent Batch Size
+
 ***
 ### CR Seed
 
@@ -14,6 +16,7 @@
 
 ***
 ### CR Value
+
 ***
 ### CR Conditioning Mixer
 
