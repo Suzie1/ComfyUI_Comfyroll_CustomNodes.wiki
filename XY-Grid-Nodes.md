@@ -2,9 +2,9 @@
 
 https://civitai.com/models/159165/comfyui-xy-grid-demos-xy-anything
 
-**Demo Workflow**
+**Demo Workflow** (right click to save from link)
 
-[CR_XY_Revised_FreeU_demo1.json](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/blob/main/workflows/XY%20Grid/CR_XY_Revised_FreeU_demo1.json)
+[CR_XY_Revised_FreeU_demo1.json](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/raw/main/workflows/XY%20Grid/CR_XY_Revised_FreeU_demo1.json)
 
 ### CR XY List
 ***
